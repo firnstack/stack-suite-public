@@ -1,0 +1,104 @@
+# Projekt-Config-FRAGMENT aus der Kubatur-Studie — nicht unterschriftsreif.
+# Erzeugt von stack-suite/kubatur/config.py, 2026-12-13.
+# Geprueft gegen stack-spec/nachweis/config.schema.json (Teilschema).
+#
+# Variante A: GRZ 0.235 · GFZ 0.706 · BGF 2879.6 m2 ·
+# GH ueber Bezugspunkt 8.8 m · Gebaeudeklasse GK3.
+# Die Bauhuelle ist eine Studie. Den Herkunftsstatus hebt der
+# Bauvorlageberechtigte durch Freigabe, nicht dieses Skript (DR-0015 15.2).
+
+projekt:
+  id: beispiel-flurstueck
+  bezeichnung: Flurstueck beispiel-flurstueck
+
+standortkontext:            # versionierte Artefakte, kein Live-Abruf
+  []                        # keine zuordenbare Quelle — siehe Hinweise unten
+
+randbedingungen:
+  bauhuelle:
+    geometrie: bauhuelle.geojson
+    herkunftsstatus: ungeprueft_abgeleitet
+    abgeleitet_aus: "Kubatur-Studie Variante A · kontext.json sha256:8b394ab44fe9 · Rechtsfall § 30 · Bebauungsplan Nr. 4711 (Beispiel) · planungsrecht sha256:51c98240d265"
+    stand: "2026-12-13"
+    erzeugt_mit: {"site-context": {"commit": "c3775e6", "zeit": "2026-12-12T09:36:00Z", "sauber": true}, "stack-suite": {"commit": "87c10ca", "zeit": "2026-12-13T16:21:00Z", "sauber": false}}
+  planungsrecht:            # der Rahmen, auf dem die Huelle steht
+    rechtsfall: § 30
+    quelle:
+      dokument: Bebauungsplan Nr. 4711 (Beispiel)
+      stand: "2019-05-14"
+      fundstelle: Beispieldaten
+      hash: "sha256:51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916"
+    werte:                  # herkunft: festgesetzt | abgeleitet | platzhalter | nicht_ableitbar
+      grz_max:
+        wert: 0.35
+        herkunft: festgesetzt
+      grz_ii_max:
+        wert: 0.8
+        herkunft: platzhalter
+        begruendung: "aus der Plan-Datei, nicht als Festsetzung belegt"
+      gfz_max:
+        wert: 0.9
+        herkunft: festgesetzt
+      vollgeschosse_max:
+        wert: 3
+        herkunft: festgesetzt
+      gh_max_m:
+        wert: 11.5
+        einheit: m
+        herkunft: festgesetzt
+      bezugspunkt_m_nhn:
+        wert: 38.4
+        einheit: m NHN
+        herkunft: festgesetzt
+      abstandsflaeche_faktor:
+        wert: 0.4
+        einheit: × H
+        herkunft: platzhalter
+        begruendung: "aus der Plan-Datei, nicht als Festsetzung belegt"
+      abstandsflaeche_min_m:
+        wert: 3.0
+        einheit: m
+        herkunft: platzhalter
+        begruendung: "aus der Plan-Datei, nicht als Festsetzung belegt"
+  gebaeudetyp:
+    bezeichnung: Wohngebäude
+    nutzlast_kn_qm: 1.5   # Regellast Aufenthaltsraeume Wohnen, Kategorie A2 nach DIN EN 1991-1-1/NA:2010-12 mit /A1:2015-05 (nur zusammen mit DIN EN 1991-1-1:2010-12) — Ausgabe am 16.10.2026 gegen das Verlagsverzeichnis geprueft, der Zahlenwert nicht am Normtext; Bestaetigung Tragwerksplaner ausstehend
+    geschosshoehe_m: 3.0
+    gebaeudeklasse: GK3   # abgeleitet — OKFF höchstes Geschoss 6.20 m über Gelände, § 2 Abs. 3 BauO NRW
+    # erreichbar: GK1 (freistehend) oder GK2, wenn höchstens zwei Nutzungseinheiten mit zusammen nicht mehr als 400 m²
+  erschliessung:            # gesetzt, nicht hergeleitet
+    - art: kern
+      geometrie: "erschliessung.geojson#kern-01"
+      begruendung: "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW"
+    - art: schachtzone
+      geometrie: "erschliessung.geojson#schacht-01"
+      begruendung: "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen"
+
+gewerke:                    # grobe Vorstufe von zuordnung[] (docs/10)
+  - gewerk: gruendung
+    zustand: konventionell
+    begruendung: Ortbeton — kein zirkulaeres System im Katalog
+  - gewerk: tragwerk
+    zustand: systemisch_belegt
+    bausystem_ref: sembla-hohlblockstein-i2-125
+    begruendung: "Pilotsystem, tragende Anwendung bis GK4 mit Pruefberichten"
+  - gewerk: fassade
+    zustand: offen
+    begruendung: Zweitsystem-Onboarding laeuft
+  - gewerk: dach
+    zustand: offen
+  - gewerk: innenausbau
+    zustand: offen
+  - gewerk: tga
+    zustand: offen
+  - gewerk: aussenanlagen
+    zustand: offen
+
+# Fehlt fuer eine vollstaendige Projekt-Config (entsteht erst mit dem Modell):
+#   modell_referenz
+#   zuordnung
+#
+# Hinweise aus der Erzeugung:
+#   - synthetischer Kontext — kein Standortkontext-Eintrag erzeugt
+#   - Rahmen enthält Platzhalter: abstandsflaeche_faktor, abstandsflaeche_min_m, geschosshoehe_m, grz_ii_max — die Hülle steht insoweit auf Annahmen. Wird sie freigegeben, muss die Freigabe sie in bauhuelle.absorbierte_platzhalter benennen (docs/05, 5.1)
+#   - Gewerke noch offen: fassade, dach, innenausbau, tga, aussenanlagen — die Systemabdeckung ist insoweit eine Untergrenze

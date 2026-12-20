@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bauvoranfrage — beispiel-flurstueck</title><style>
+ *{box-sizing:border-box}
+ body{font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+      margin:0 auto;padding:2.5rem 2rem 4rem;max-width:920px;color:#1f2328;background:#fff}
+ h1{font-size:1.5rem;margin:0 0 .3rem} h2{font-size:1.05rem;margin:2.2rem 0 .7rem;
+      padding-bottom:.3rem;border-bottom:1px solid #d8dee4}
+ h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:#57606a;margin:1.6rem 0 .6rem}
+ .u{color:#57606a;font-size:.9rem;margin:0 0 1.4rem}
+ .kopf{display:grid;grid-template-columns:150px 1fr;gap:.3rem 1rem;font-size:.9rem;margin:1.2rem 0}
+ .kopf dt{color:#57606a} .kopf dd{margin:0}
+ .warn{background:#fff8c5;border-left:3px solid #d4a72c;padding:.7rem 1rem;margin:1.2rem 0;
+      font-size:.88rem;border-radius:0 4px 4px 0}
+ .warn ul{margin:.4rem 0 0;padding-left:1.1rem}
+ table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0 1rem}
+ th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid #d8dee4;vertical-align:top}
+ th{color:#57606a;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+ td.z{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ .ampel{display:inline-block;padding:.1rem .45rem;border-radius:99px;font-size:.72rem;font-weight:600}
+ .a-gruen{background:#ddf4e4;color:#116329} .a-gelb{background:#fff8c5;color:#7d4e00}
+ .a-rot{background:#ffebe9;color:#a40e26}
+ .frage{display:grid;grid-template-columns:34px 1fr;gap:.2rem .6rem;padding:.7rem 0;
+      border-bottom:1px solid #eaeef2}
+ .frage .nr{font-weight:600;color:#57606a} .frage p{margin:0}
+ .frage .gl{font-size:.78rem;color:#57606a;margin-top:.25rem}
+ .plan{border:1px solid #d8dee4;border-radius:6px;padding:.8rem;background:#fff}
+ .legende{display:flex;gap:1rem;flex-wrap:wrap;font-size:.75rem;color:#57606a;margin-top:.5rem}
+ .legende i{display:inline-block;width:10px;height:10px;margin-right:.3rem;border-radius:2px}
+ code{font:.8rem ui-monospace,Menlo,monospace;background:#eef1f4;padding:.05rem .3rem;border-radius:3px}
+ .fuss{margin-top:2.5rem;padding-top:.9rem;border-top:1px solid #d8dee4;color:#57606a;font-size:.8rem}
+ ul.offen{margin:.4rem 0 1.2rem;padding-left:1.1rem;font-size:.9rem}
+ ul.offen li{margin:.25rem 0}
+ .drucken{position:fixed;top:1rem;right:1rem;font:inherit;font-size:.85rem;
+      padding:.4rem .9rem;border:1px solid #d8dee4;border-radius:6px;
+      background:#fff;color:#1f2328;cursor:pointer}
+ .drucken:hover{border-color:#57606a}
+ @media print{
+   body{padding:0;max-width:none;font-size:10.5pt}
+   .drucken{display:none}
+   h2{page-break-after:avoid}
+   .frage,tr,li,.plan,.kopf{page-break-inside:avoid}
+   .plan svg{max-width:100%;height:auto}
+   a[href]::after{content:""}
+   .warn{border-left-width:2px}
+ }
+ @page{size:A4;margin:18mm 16mm 20mm}
+</style></head><body>
+
+<button class="drucken" onclick="window.print()">Als PDF sichern</button>
+<h1>Bauvoranfrage — Gesprächsgrundlage</h1>
+<p class="u">Erzeugt am 2026-12-13 aus der Kubatur-Studie, Variante A ·
+   stack-suite/kubatur/voranfrage.py 0.2</p>
+<div class='warn'><strong>Synthetischer Kontext.</strong> Diese Voranfrage beruht auf erfundenen Beispieldaten und ist nicht versandfähig.</div>
+<dl class="kopf">
+  <dt>Vorhaben</dt><dd>Neubau in demontierbarer, trocken gefügter Bauweise</dd>
+  <dt>Antragsteller</dt><dd></dd>
+  <dt>Grundstück</dt><dd>beispiel-flurstueck ·
+      4076 m²</dd>
+  <dt>Lage</dt><dd>ETRS89/UTM32 435000 /
+      5704300 · Gelände 38.00 m NHN</dd>
+  <dt>Rechtsrahmen</dt><dd>§ 30 (angenommen, nicht belegt) · Bebauungsplan Nr. 4711 (Beispiel)
+      · Stand 2019-05-14</dd>
+  <dt>BauNVO-Fassung</dt><dd>nicht bestimmt — Datum der öffentlichen Auslegung fehlt (§§ 25 bis 25g BauNVO)</dd>
+  <dt>Höhenbezug</dt><dd>38.40 m NHN —
+      OK Gehweg Mitte Zufahrt (Beispiel)</dd>
+</dl>
+
+
+
+<h2>Vorhabenbeschreibung</h2>
+<table><thead><tr><th>Baukörper</th><th>Grundfläche</th><th>Geschosse</th><th>Höhe über Gelände</th>
+  <th>GH über Bezugspunkt</th></tr></thead><tbody>
+  <tr><td>K1</td><td class='z'>960 m²</td><td class='z'>3</td><td class='z'>9.00 m</td><td class='z'>8.80 m</td></tr>
+</tbody></table>
+
+<h2>Maß der baulichen Nutzung</h2>
+<table><thead><tr><th>Kennwert</th><th>Vorhaben</th><th>zulässig</th><th>Beurteilung</th></tr></thead>
+<tbody><tr><td>Grundfläche (GR)</td><td class='z'>960 m²</td><td class='z'>—</td><td><span class='ampel '>—</span></td></tr><tr><td>GRZ</td><td class='z'>0.235</td><td class='z'>0.35</td><td><span class='ampel a-gruen'>eingehalten</span></td></tr><tr><td>GRZ II (§ 19 Abs. 4 BauNVO)</td><td class='z'>0.325</td><td class='z'>0.525</td><td><span class='ampel a-gruen'>eingehalten</span></td></tr><tr><td>Geschossfläche (GF)</td><td class='z'>2880 m²</td><td class='z'>—</td><td><span class='ampel '>—</span></td></tr><tr><td>GFZ</td><td class='z'>0.706</td><td class='z'>0.9</td><td><span class='ampel a-gruen'>eingehalten</span></td></tr><tr><td>Vollgeschosse</td><td class='z'>3</td><td class='z'>3</td><td><span class='ampel a-gruen'>eingehalten</span></td></tr><tr><td>Gebäudehöhe über Bezugspunkt</td><td class='z'>8.80 m</td><td class='z'>11.5 m</td><td><span class='ampel a-gruen'>eingehalten</span></td></tr><tr><td>Brutto-Grundfläche (überschlägig)</td><td class='z'>2880 m²</td><td class='z'>—</td><td><span class='ampel '>—</span></td></tr><tr><td>Brutto-Rauminhalt</td><td class='z'>8639 m³</td><td class='z'>—</td><td><span class='ampel '>—</span></td></tr></tbody></table>
+
+<p class="u">GRZ II, Grenze 0.525: GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung.</p><p class="u">Günstiger sein kann, geht aber nicht in die Rechnung: § 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden. § 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen. § 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert. § 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten.</p>
+
+<h2>Abstandsflächen</h2>
+<p class="u">Vereinfachte Prüfung: je Wand senkrecht nach außen abgetragen, Tiefe
+  0.4 × H, mindestens 3.0 m
+  (BauO NRW 2018 § 6). H ist die Wandhöhe mit dem Dachzuschlag
+  nach § 6 Abs. 4 Satz 7 BauO NRW. Vorbauten und Privilegierungen sind nicht berücksichtigt.</p>
+<table><thead><tr><th>Wand</th><th>Länge</th><th>H</th><th>Grundlage</th><th>Tiefe</th><th>Lage</th></tr></thead>
+<tbody><tr><td>K1 · Wand 1</td><td class='z'>39.50 m</td><td class='z'>9.32 m</td><td>§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5</td><td class='z'>3.73 m</td><td><span class='ampel a-gruen'>auf dem Grundstück</span></td></tr><tr><td>K1 · Wand 2</td><td class='z'>24.30 m</td><td class='z'>9.12 m</td><td>§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5</td><td class='z'>3.65 m</td><td><span class='ampel a-gruen'>auf dem Grundstück</span></td></tr><tr><td>K1 · Wand 3</td><td class='z'>39.50 m</td><td class='z'>9.08 m</td><td>§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5</td><td class='z'>3.63 m</td><td><span class='ampel a-gruen'>auf dem Grundstück</span></td></tr><tr><td>K1 · Wand 4</td><td class='z'>24.30 m</td><td class='z'>9.28 m</td><td>§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5</td><td class='z'>3.71 m</td><td><span class='ampel a-gruen'>auf dem Grundstück</span></td></tr></tbody></table>
+<p class="u">Nicht gerechnet: Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad. Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert. Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen</p>
+<p class="u">Faktor 0.4: § 6 Abs. 5 Satz 1 BauO NRW: 0,4 H, mindestens 3 m.</p>
+<p class="u">Nicht gerechnet: § 6 Abs. 5 Satz 3 BauO NRW: zu öffentlichen Verkehrs-, Grün- und Wasserflächen in Kern- und urbanen Gebieten 0,2 H — Lage zu öffentlichen Flächen nicht modelliert. § 6 Abs. 2 BauO NRW: Abstandsflächen auf öffentlichen Verkehrsflächen bis zur Mitte — nicht modelliert, die Fläche muss auf dem Grundstück liegen.</p>
+
+<h2>Lageplanskizze</h2>
+<div class="plan"><svg viewBox="0 0 720 670" width="100%" role="img" aria-label="Lageplanskizze der Variante A">
+<polygon points="63.8,347.6 149.0,347.6 149.0,290.8 63.8,290.8" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="74.5,514.3 152.5,514.3 152.5,464.6 74.5,464.6" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="322.8,642.0 485.9,642.0 485.9,563.9 322.8,563.9" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="585.2,464.6 691.6,464.6 691.6,344.0 585.2,344.0" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="578.1,216.4 670.3,216.4 670.3,152.5 578.1,152.5" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="244.7,99.3 379.5,99.3 379.5,28.4 244.7,28.4" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="28.4,156.1 99.3,156.1 99.3,85.1 28.4,85.1" fill="#e6e9ec" stroke="#8c959f" stroke-width="1"/>
+<polygon points="241.2,432.7 489.5,446.9 503.6,241.2 255.4,227.0" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<polygon points="264.8,415.5 468.4,427.1 480.0,258.4 276.4,246.8" fill="none" stroke="#8250df" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polygon points="291.7,383.6 431.8,383.6 431.8,396.8 291.7,396.8" fill="#8250df" fill-opacity="0.13" stroke="#8250df" stroke-width="0.6" stroke-dasharray="3 3"/>
+<polygon points="431.8,383.6 431.8,297.4 444.8,297.4 444.8,383.6" fill="#8250df" fill-opacity="0.13" stroke="#8250df" stroke-width="0.6" stroke-dasharray="3 3"/>
+<polygon points="431.8,297.4 291.7,297.4 291.7,284.5 431.8,284.5" fill="#8250df" fill-opacity="0.13" stroke="#8250df" stroke-width="0.6" stroke-dasharray="3 3"/>
+<polygon points="291.7,297.4 291.7,383.6 278.6,383.6 278.6,297.4" fill="#8250df" fill-opacity="0.13" stroke="#8250df" stroke-width="0.6" stroke-dasharray="3 3"/>
+<polygon points="291.7,383.6 431.8,383.6 431.8,297.4 291.7,297.4" fill="#0969da" fill-opacity="0.75" stroke="#0a3069" stroke-width="1.2"/>
+<text x="361.8" y="340.5" fill="#fff" font-size="12" font-family="sans-serif" text-anchor="middle" dominant-baseline="middle">K1 · 3 G</text>
+<g transform="translate(682,28)"><line x1="0" y1="16" x2="0" y2="-16" stroke="#1f2328" stroke-width="1.5"/><polygon points="0,-20 -4,-10 4,-10" fill="#1f2328"/><text x="0" y="30" font-size="11" font-family="sans-serif" text-anchor="middle" fill="#1f2328">N</text></g>
+<g transform="translate(14,652)"><line x1="0" y1="0" x2="177.3" y2="0" stroke="#1f2328" stroke-width="2"/><line x1="0" y1="-4" x2="0" y2="4" stroke="#1f2328" stroke-width="2"/><line x1="177.3" y1="-4" x2="177.3" y2="4" stroke="#1f2328" stroke-width="2"/><text x="88.7" y="-7" font-size="11" font-family="sans-serif" text-anchor="middle" fill="#1f2328">50 m</text></g>
+</svg></div>
+<p class="legende"><span><i style="background:#0969da"></i>Vorhaben</span>
+  <span><i style="background:#1a7f37"></i>Grundstücksgrenze</span>
+  <span><i style="background:#8250df"></i>Baufenster / Abstandsflächen</span>
+  <span><i style="background:#e6e9ec"></i>Bestand</span>
+  <span>Norden oben · Kontext aus LoD2 und DGM1, Geobasis NRW</span></p>
+
+<h2>Fragen an die Bauaufsicht</h2>
+<h3>Auslegung</h3><div class='frage'><div class='nr'>1</div><div><p>Wann wurde der Entwurf des Bebauungsplans öffentlich ausgelegt? Davon hängt ab, nach welcher Fassung der BauNVO er zu lesen ist.</p><p class='gl'>§§ 25 bis 25g BauNVO · § 3 Abs. 2 BauGB · <em>Anlass: BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt</em></p></div></div><div class='frage'><div class='nr'>2</div><div><p>Folgende Werte konnten wir keiner Festsetzung entnehmen und haben sie angenommen: grz_ii_max, abstandsflaeche_faktor, abstandsflaeche_min_m. Bitte um Bestätigung oder Korrektur.</p><p class='gl'>Auskunft zur Beschlusslage</p></div></div><h3>Grundsatz</h3><div class='frage'><div class='nr'>3</div><div><p>Ist die vorgesehene Nutzung (WA) an diesem Standort planungsrechtlich zulässig?</p><p class='gl'>§ 30 / § 34 BauGB</p></div></div><div class='frage'><div class='nr'>4</div><div><p>Gilt die Erschließung (Zufahrt, Wasser, Abwasser, Strom) als gesichert?</p><p class='gl'>§ 30 Abs. 1 BauGB</p></div></div><div class='frage'><div class='nr'>5</div><div><p>Welcher Stellplatzschlüssel ist anzusetzen, und werden Stellplätze und Zufahrten auf die GRZ angerechnet?</p><p class='gl'>§ 19 Abs. 4 BauNVO · kommunale Stellplatzsatzung</p></div></div><div class='frage'><div class='nr'>6</div><div><p>Sind Altlasten, Kampfmittel, Denkmalschutz oder Baulasten bekannt, die dem Vorhaben entgegenstehen?</p><p class='gl'>Auskunft der Fachämter</p></div></div><h3>Bauweise</h3><div class='frage'><div class='nr'>7</div><div><p>Das Vorhaben ist als demontierbare, trocken gefügte Konstruktion geplant, deren Bauteile am Ende der Nutzung zurückgebaut und wiederverwendet werden sollen. Bestehen dagegen aus bauordnungsrechtlicher Sicht grundsätzliche Bedenken, insbesondere zu Standsicherheit, Brand- und Schallschutz?</p><p class='gl'>§ 3 BauO NRW · Nachweisführung im Bauantrag</p></div></div>
+
+
+
+<div class="fuss">
+<p><strong>Vorbehalt.</strong> Diese Zusammenstellung ist eine Studie, kein Bauantrag und keine
+Bauvorlage. Die Kennzahlen sind überschlägig ermittelt: Brutto-Grundfläche ohne Abzüge nach
+DIN 277, Abstandsflächen vereinfacht, Geländehöhen aus dem DGM1 ohne Interpolation. Maßgeblich
+sind die Festsetzungen des Bebauungsplans und die Beurteilung durch die Bauaufsicht.</p>
+<p>Kontextmodell: <code>8b394ab44fe9383d</code> ·
+Rechtsrahmen: <code>51c98240d265e48c</code> ·
+Rechnung: kennzahlen.py 0.2</p>
+</div>
+</body></html>

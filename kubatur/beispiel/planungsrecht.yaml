@@ -1,0 +1,63 @@
+format: firn-planungsrecht
+version: '0.1'
+rechtsfall: '30'
+quelle:
+  dokument: Bebauungsplan Nr. 4711 (Beispiel)
+  stand: '2019-05-14'
+  satzungsbeschluss_am: '2019-03-28'
+  fundstelle: Beispieldaten
+# Festgesetzt heisst nur, was mit Fundstelle abgeschrieben ist (DR-0020
+# Nachtrag III). GRZ II und Abstandsflaechen setzt dieser Plan nicht fest.
+art_der_nutzung:
+  wert: WA
+  herkunft: festgesetzt
+  fundstelle:
+    ort: Planzeichnung, Nutzungsschablone
+    nummer: A1
+bauweise: offen
+mass:
+  grz_max:
+    wert: 0.35
+    herkunft: festgesetzt
+    fundstelle:
+      ort: Planzeichnung, Nutzungsschablone
+      nummer: A1
+  grz_ii_max: 0.8
+  gfz_max:
+    wert: 0.9
+    herkunft: festgesetzt
+    fundstelle:
+      ort: Planzeichnung, Nutzungsschablone
+      nummer: A1
+  vollgeschosse_max:
+    wert: 3
+    herkunft: festgesetzt
+    fundstelle:
+      ort: Planzeichnung, Nutzungsschablone
+      nummer: A1
+hoehe:
+  bezugspunkt_m_nhn:
+    wert: 38.4
+    herkunft: festgesetzt
+    fundstelle:
+      ort: Textteil
+      nummer: '2.1'
+  bezugspunkt_beschreibung: OK Gehweg Mitte Zufahrt (Beispiel)
+  gh_max_m:
+    wert: 11.5
+    herkunft: festgesetzt
+    fundstelle:
+      ort: Textteil
+      nummer: '2.2'
+  th_max_m: null
+  fh_max_m: null
+abstandsflaechen:
+  faktor: 0.4
+  mindestmass_m: 3.0
+  grundlage: BauO NRW 2018 § 6
+baufenster: baufenster.geojson
+anrechenbare_flaechen_m2:
+  stellplaetze_und_zufahrten: 320
+  nebenanlagen: 45
+  tiefgarage_ausserhalb: 0
+geschosshoehe_m: 3.0

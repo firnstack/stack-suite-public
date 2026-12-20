@@ -1,0 +1,34 @@
+{
+  "format": "firn-unterlagenregister",
+  "version": "0.1",
+  "datenklasse": "K1 (Register)",
+  "hinweis": "Dokumente der Klassen K2/K3 sind hier nur referenziert, nicht abgelegt.",
+  "eintraege": [
+    {
+      "id": "U01",
+      "titel": "Bebauungsplan Nr. 4711 (Beispiel)",
+      "typ": "bplan",
+      "datei": "bplan-4711-beispiel.txt",
+      "groesse_bytes": 39,
+      "sha256": "447c4623866102f29947005b0346772f518f4d25d46b0f6c11e9205ee3e99700",
+      "stand": "2019-05-14",
+      "quelle": "Musterstadt, Beispieldaten",
+      "aussage": "GRZ 0,35 - GFZ 0,9 - GH 11,5 m - Baugrenzen",
+      "datenklasse": "K1",
+      "erfasst_am": "2026-09-04"
+    },
+    {
+      "id": "U02",
+      "titel": "Baulastenauskunft (Beispiel)",
+      "typ": "baulast",
+      "datei": "baulast-beispiel.txt",
+      "groesse_bytes": 28,
+      "sha256": "9c8ceb0f3f903ce1f5c9a813b4af6fa50b2a12ef4f7697682b5c7dfba25fe5ba",
+      "stand": "2026-08-20",
+      "quelle": "Bauaufsicht, Beispieldaten",
+      "aussage": "keine eingetragenen Baulasten",
+      "datenklasse": "K1",
+      "erfasst_am": "2026-09-04"
+    }
+  ]
+}

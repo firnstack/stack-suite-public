@@ -1,0 +1,260 @@
+{
+ "format": "firn-residualwert",
+ "version": "0.1",
+ "datenklasse": "K1",
+ "waehrung": "EUR",
+ "variante": "A",
+ "grundlage": {
+  "bgf_m2": 2879.6,
+  "grundstueck_m2": 4076.0,
+  "geschossflaeche_m2": 2879.6,
+  "kalkulation": {
+   "datei": "kalkulation.yaml",
+   "stand": "2026-09-12",
+   "sha256": "sha256:f6e607d952aa44596b1833133380262f17e6f60513143c3916c74cc34a902d49",
+   "datenklasse": "K1"
+  },
+  "mengengeruest": {
+   "bauteiltyp_ref": "sembla-hohlblockstein-i2-125",
+   "gewerk": "tragwerk",
+   "summe_stueck": 18434
+  }
+ },
+ "erloes": {
+  "art": "verkauf",
+  "kennwert": {
+   "wert": 5600.0,
+   "herkunft": "platzhalter",
+   "quelle": "Beispielwert — im Ernstfall Gutachterausschuss/Kaufpreissammlung"
+  },
+  "wohnflaeche_m2": 2246.1,
+  "herleitung": "2246.1 m2 WFl x 5600.00 EUR/m2",
+  "brutto_eur": 12578092.8,
+  "vertriebskosten_eur": 503123.71,
+  "vertriebskosten_anteil": {
+   "wert": 0.04,
+   "herkunft": "platzhalter"
+  },
+  "netto_eur": 12074969.09,
+  "herkunft": "platzhalter"
+ },
+ "kosten": {
+  "kg100_200_eur": 183420.0,
+  "kg300_400": {
+   "posten": [
+    {
+     "gewerk": "gruendung",
+     "art": "geschaetzt",
+     "betrag_eur": 547124.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 190.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 190.00 EUR/m2"
+    },
+    {
+     "gewerk": "tragwerk",
+     "art": "unterlegt",
+     "betrag_eur": 1497392.0,
+     "unterlegt_eur": 101387.0,
+     "eur_je_m2_bgf": 520.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 520.00 EUR/m2, davon 101,387 EUR (7 %) aus Mengen unterlegt",
+     "menge": {
+      "bauteiltyp_ref": "sembla-hohlblockstein-i2-125",
+      "menge_stueck": 18434,
+      "eur_je_stueck": 5.5,
+      "betrag_eur": 101387.0,
+      "herkunft": "platzhalter",
+      "umfang": "Aussenwaende der Kubatur — ohne Decken, Innenwaende und Gruendung",
+      "quelle": "mengengeruest.json (stueckliste.py)",
+      "herleitung": "18434 Stueck x 5.50 EUR (Material 3.40 + Lohn 2.10)"
+     },
+     "unterlegt_anteil": 0.0677
+    },
+    {
+     "gewerk": "fassade",
+     "art": "geschaetzt",
+     "betrag_eur": 892676.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 310.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 310.00 EUR/m2"
+    },
+    {
+     "gewerk": "dach",
+     "art": "geschaetzt",
+     "betrag_eur": 374348.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 130.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 130.00 EUR/m2"
+    },
+    {
+     "gewerk": "innenausbau",
+     "art": "geschaetzt",
+     "betrag_eur": 1382208.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 480.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 480.00 EUR/m2"
+    },
+    {
+     "gewerk": "tga",
+     "art": "geschaetzt",
+     "betrag_eur": 1324616.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 460.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 460.00 EUR/m2"
+    },
+    {
+     "gewerk": "aussenanlagen",
+     "art": "geschaetzt",
+     "betrag_eur": 201572.0,
+     "unterlegt_eur": 0.0,
+     "eur_je_m2_bgf": 70.0,
+     "herkunft": "platzhalter",
+     "quelle": "Beispielwert",
+     "herleitung": "2879.6 m2 BGF x 70.00 EUR/m2"
+    }
+   ],
+   "gerechnet_eur": 0,
+   "geschaetzt_eur": 6219936.0,
+   "unterlegt_eur": 101387.0,
+   "summe_eur": 6219936.0,
+   "herkunft": "platzhalter",
+   "luecken": []
+  },
+  "kg500_eur": 310996.8,
+  "kg600_eur": 0.0,
+  "stellplaetze": {
+   "gerechnet": false,
+   "summe_eur": 0.0,
+   "anzahl": null,
+   "herkunft": null,
+   "fehlt": [
+    "Stellplatzschlüssel",
+    "Kosten je Stellplatz",
+    "mittlere Wohnungsgröße"
+   ],
+   "herleitung": "nicht gerechnet — es fehlt: Stellplatzschlüssel, Kosten je Stellplatz, mittlere Wohnungsgröße"
+  },
+  "abbruch": null,
+  "kg700_baunebenkosten_eur": 1208583.5,
+  "herstellungskosten_eur": 7922936.3,
+  "finanzierung_eur": 396146.82,
+  "summe_ohne_gewinn_eur": 8822206.83
+ },
+ "wagnis_und_gewinn": {
+  "betrag_eur": 1323331.02,
+  "anteil": {
+   "wert": 0.15,
+   "herkunft": "platzhalter"
+  },
+  "bezug": "kosten"
+ },
+ "residuum_eur": 2432554.94,
+ "erwerbsnebenkosten": {
+  "satz": 0.085,
+  "herkunft": "platzhalter",
+  "betrag_eur": 190568.82,
+  "posten": {
+   "grunderwerbsteuer": {
+    "wert": 0.065,
+    "herkunft": "platzhalter",
+    "quelle": "GrEStG i. V. m. Landesrecht NRW, 6,5 %"
+   },
+   "notar_und_grundbuch": {
+    "wert": 0.02,
+    "herkunft": "platzhalter"
+   },
+   "makler": {
+    "wert": 0.0,
+    "herkunft": "platzhalter",
+    "quelle": "Beispielsetzung — kein Makler angesetzt"
+   }
+  }
+ },
+ "grundstueck_max_eur": 2241986.12,
+ "grundstueck_max_eur_je_m2": 550.05,
+ "kalkulationstiefe": {
+  "unterlegt_eur": 101387.0,
+  "anteil_an_kg300_400": 0.0163,
+  "anteil_an_gesamtkosten": 0.0115,
+  "bedeutung": "Anteil der Kostensumme, der durch Mengen mal Einheitspreis unterlegt ist. Der Rest steht auf einem Kennwert je Quadratmeter — also auf einer Pauschale. Das ist die pruefbare Fassung des Satzes 'echte Gewerke-Kalkulation statt Quadratmeter-Pauschale'.",
+  "je_gewerk": {
+   "gruendung": 0.0,
+   "tragwerk": 0.0677,
+   "fassade": 0.0,
+   "dach": 0.0,
+   "innenausbau": 0.0,
+   "tga": 0.0,
+   "aussenanlagen": 0.0
+  }
+ },
+ "herkunft": "platzhalter",
+ "bodenrichtwert": {
+  "verfuegbar": true,
+  "brw_eur_je_m2": 520.0,
+  "stichtag": "2026-01-01",
+  "zone": "Beispielzone",
+  "zonenwahl": null,
+  "herkunft": "platzhalter",
+  "quelle": "keine — erfundener Wert",
+  "grundstueck_zum_brw_eur": 2119520.0,
+  "spielraum_eur": 122466.12,
+  "spielraum_anteil": 0.0578,
+  "vorbehalt": "Der Bodenrichtwert ist ein Lagewert für ein Richtwertgrundstück, kein Kaufpreis. Zuschnitt, Erschließungszustand, Altlasten und die tatsächliche Ausnutzbarkeit weichen davon ab (§ 196 BauGB)."
+ },
+ "hinweise": [
+  "**Die Spanne ist breiter als das Ergebnis.** Zehn Prozent auf Erlös und Kosten verschieben den tragbaren Grundstückspreis von 278.382 auf 4.205.590 EUR. Der Ansatzwert ist ein Punkt in dieser Spanne, keine Prognose.",
+  "**Die Frage „Lohnt sich das?“ ist hier nicht beantwortet.** Der Kaufpreis zum Bodenrichtwert (2.119.520 EUR) liegt innerhalb der Spanne. Über das Vorzeichen entscheidet damit nicht die Rechnung, sondern die Wahl der Kennwerte. Belastbar wird das erst, wenn Erlös- und Kostenkennwerte eine bessere Herkunft als „platzhalter“ tragen.",
+  "**Diese Rechnung enthält keine Stellplatzkosten.** Es fehlt: Stellplatzschlüssel, Kosten je Stellplatz, mittlere Wohnungsgröße. Die mittlere Wohnungsgröße führen die Grundstücksmarktdaten NRW je Gemeinde (`--grundstuecksmarktdaten`); den Schlüssel nennt die Stellplatzsatzung der Gemeinde (§ 48 BauO NRW 2018), den Preis je Platz ein Angebot oder der Ablösebetrag derselben Satzung. Solange die Position fehlt, ist der tragbare Grundstückspreis insoweit zu hoch — und zwar nicht um die Bausumme, sondern um sie samt Baunebenkosten, Finanzierung und Gewinnanspruch."
+ ],
+ "vorbehalt": "Mindestens ein Kennwert dieser Rechnung ist nicht belegt (schwächste Herkunft: platzhalter). Das Ergebnis taugt zum Vergleich zweier Varianten, nicht als Zahl nach außen und nicht als Grundlage einer Kaufentscheidung. Durch echte Mengen unterlegt sind 1.1 % der Kosten. Der Rest steht auf Kennwerten je Quadratmeter — diese Rechnung ist überwiegend eine Pauschale, auch wenn ein Mengengerüst daneben liegt. Das ist kein Mangel dieses Moduls, sondern der Stand der Kette. Wirtschaftlichkeitsrechnung, kein Verkehrswertgutachten nach ImmoWertV und keine Anlageberatung.",
+ "spanne": [
+  {
+   "fall": "ungünstig",
+   "faktor_erloes": 0.9,
+   "faktor_kosten": 1.1,
+   "grundstueck_max_eur": 278382.42,
+   "grundstueck_max_eur_je_m2": 68.3
+  },
+  {
+   "fall": "Ansatz",
+   "faktor_erloes": 1.0,
+   "faktor_kosten": 1.0,
+   "grundstueck_max_eur": 2241986.12,
+   "grundstueck_max_eur_je_m2": 550.05
+  },
+  {
+   "fall": "günstig",
+   "faktor_erloes": 1.1,
+   "faktor_kosten": 0.9,
+   "grundstueck_max_eur": 4205589.82,
+   "grundstueck_max_eur_je_m2": 1031.79
+  }
+ ],
+ "befund": [
+  "**Die Spanne ist breiter als das Ergebnis.** Zehn Prozent auf Erlös und Kosten verschieben den tragbaren Grundstückspreis von 278.382 auf 4.205.590 EUR. Der Ansatzwert ist ein Punkt in dieser Spanne, keine Prognose.",
+  "**Die Frage „Lohnt sich das?“ ist hier nicht beantwortet.** Der Kaufpreis zum Bodenrichtwert (2.119.520 EUR) liegt innerhalb der Spanne. Über das Vorzeichen entscheidet damit nicht die Rechnung, sondern die Wahl der Kennwerte. Belastbar wird das erst, wenn Erlös- und Kostenkennwerte eine bessere Herkunft als „platzhalter“ tragen."
+ ],
+ "erzeugt_mit": {
+  "site-context": {
+   "commit": "c3775e6",
+   "zeit": "2026-12-12T09:36:00Z",
+   "sauber": true
+  },
+  "stack-suite": {
+   "commit": "87c10ca",
+   "zeit": "2026-12-13T16:21:00Z",
+   "sauber": false
+  }
+ }
+}

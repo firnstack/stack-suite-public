@@ -1,0 +1,86 @@
+{
+ "format": "firn-systemabdeckung",
+ "version": "0.1",
+ "gefuehrte_gewerke": 7,
+ "je_zustand": {
+  "systemisch_belegt": 1,
+  "konventionell": 1,
+  "offen": 5
+ },
+ "systemabdeckung_gewerke": 0.143,
+ "systemabdeckung_gewerke_herkunft": "gerechnet — braucht keine Annahmen",
+ "systemisch_belegt": [
+  {
+   "gewerk": "tragwerk",
+   "bausystem_ref": "sembla-hohlblockstein-i2-125"
+  }
+ ],
+ "vorstufe_von": "kreislauffaehige_masse_anteil (stack-spec/docs/04, w1) — sobald der Materialpass echte Massen liefert, gilt die Messung",
+ "systemabdeckung_masse": 0.55,
+ "systemabdeckung_masse_herkunft": "platzhalter",
+ "massenanteile": {
+  "tragwerk": {
+   "anteil": 0.55,
+   "herkunft": "platzhalter"
+  },
+  "gruendung": {
+   "anteil": 0.15,
+   "herkunft": "platzhalter"
+  },
+  "fassade": {
+   "anteil": 0.12,
+   "herkunft": "platzhalter"
+  },
+  "innenausbau": {
+   "anteil": 0.08,
+   "herkunft": "platzhalter"
+  },
+  "dach": {
+   "anteil": 0.06,
+   "herkunft": "platzhalter"
+  },
+  "tga": {
+   "anteil": 0.02,
+   "herkunft": "platzhalter"
+  },
+  "aussenanlagen": {
+   "anteil": 0.02,
+   "herkunft": "platzhalter"
+  }
+ },
+ "vorbehalt": "Die Massenanteile sind nicht belegt. Dieser Wert taugt zum Vergleich zweier Varianten, nicht fuer eine Aussage nach aussen (docs/10, 4.2).",
+ "gewerke": [
+  {
+   "gewerk": "gruendung",
+   "zustand": "konventionell",
+   "begruendung": "Ortbeton — kein zirkulaeres System im Katalog"
+  },
+  {
+   "gewerk": "tragwerk",
+   "zustand": "systemisch_belegt",
+   "bausystem_ref": "sembla-hohlblockstein-i2-125",
+   "begruendung": "Pilotsystem, tragende Anwendung bis GK4 mit Pruefberichten"
+  },
+  {
+   "gewerk": "fassade",
+   "zustand": "offen",
+   "begruendung": "Zweitsystem-Onboarding laeuft"
+  },
+  {
+   "gewerk": "dach",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "innenausbau",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "tga",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "aussenanlagen",
+   "zustand": "offen"
+  }
+ ]
+}

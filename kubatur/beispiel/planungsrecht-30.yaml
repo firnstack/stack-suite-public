@@ -1,0 +1,42 @@
+# Planungsrechtlicher Rahmen — § 30 (qualifizierter Bebauungsplan)
+# Jede Zeile hier ersetzt eine Annahme im Code. Was leer bleibt, wird als
+# Platzhalter gekennzeichnet und faellt im Bericht auf.
+format: firn-planungsrecht
+version: "0.1"
+rechtsfall: "30"
+
+quelle:
+  dokument: "Bebauungsplan Nr. ___"
+  stand: "JJJJ-MM-TT"
+  fundstelle: "z. B. Ratsinformationssystem, Satzungsbeschluss"
+
+art_der_nutzung: WA          # WR WA MI MU GE GI SO — nur Dokumentation
+bauweise: offen              # offen | geschlossen | abweichend
+
+mass:
+  grz_max: 0.4
+  grz_ii_max: 0.8            # § 19 Abs. 4 BauNVO, Kappungsgrenze
+  gfz_max: 1.2
+  vollgeschosse_max: 3
+
+hoehe:
+  bezugspunkt_m_nhn: null    # null = aus DGM am Grundstuecksschwerpunkt (Platzhalter!)
+  bezugspunkt_beschreibung: "z. B. OK Gehweg Mitte Grundstueckszufahrt, B-Plan Ziff. __"
+  gh_max_m: 12.0             # Gebaeudehoehe ueber Bezugspunkt
+  th_max_m: null             # Traufhoehe — v0 nicht geprueft, siehe README
+  fh_max_m: null             # Firsthoehe  — v0 nicht geprueft
+
+abstandsflaechen:
+  faktor: 0.4                # BauO NRW 2018 § 6 Abs. 5, Regelfall
+  mindestmass_m: 3.0
+  grundlage: "BauO NRW 2018 § 6"
+
+baufenster: baufenster.geojson   # Baugrenzen als Polygon in EPSG:25832, null wenn keins
+
+# Auf die GRZ anrechenbare Flaechen nach § 19 Abs. 4 BauNVO
+anrechenbare_flaechen_m2:
+  stellplaetze_und_zufahrten: 0
+  nebenanlagen: 0
+  tiefgarage_ausserhalb: 0
+
+geschosshoehe_m: 3.0         # Annahme fuer die Studie, keine Festsetzung

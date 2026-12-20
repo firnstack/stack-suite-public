@@ -1,0 +1,22 @@
+format: firn-gewerke
+# Schichtung fuer den synthetischen Beispielstandort.
+# Nicht genannte Gewerke gelten als offen und werden so protokolliert.
+gewerke:
+  - gewerk: tragwerk
+    zustand: systemisch_belegt
+    bausystem_ref: "sembla-hohlblockstein-i2-125"
+    begruendung: "Pilotsystem, tragende Anwendung bis GK4 mit Pruefberichten"
+  - gewerk: gruendung
+    zustand: konventionell
+    begruendung: "Ortbeton — kein zirkulaeres System im Katalog"
+  - gewerk: fassade
+    zustand: offen
+    begruendung: "Zweitsystem-Onboarding laeuft"
+  - gewerk: dach
+    zustand: offen
+  - gewerk: innenausbau
+    zustand: offen
+  - gewerk: tga
+    zustand: offen
+  - gewerk: aussenanlagen
+    zustand: offen

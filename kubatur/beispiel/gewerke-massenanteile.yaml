@@ -1,0 +1,28 @@
+format: firn-gewerke-massenanteile
+quelle: "noch zu belegen — eigene Massenbilanz aus Projekt 1 oder Literatur mit Fundstelle"
+# ACHTUNG: Platzhalter. Plausibel gereiht (ein mineralischer Rohbau wiegt mehr
+# als die Lueftungsanlage), aber nicht belegt. Solange hier platzhalter steht,
+# traegt das Ergebnis diese Herkunft und gehoert in keine Aussendarstellung
+# (stack-spec/docs/10, Abschnitt 4.2).
+anteile:
+  tragwerk:
+    anteil: 0.55
+    herkunft: platzhalter
+  gruendung:
+    anteil: 0.15
+    herkunft: platzhalter
+  fassade:
+    anteil: 0.12
+    herkunft: platzhalter
+  innenausbau:
+    anteil: 0.08
+    herkunft: platzhalter
+  dach:
+    anteil: 0.06
+    herkunft: platzhalter
+  tga:
+    anteil: 0.02
+    herkunft: platzhalter
+  aussenanlagen:
+    anteil: 0.02
+    herkunft: platzhalter

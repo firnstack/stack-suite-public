@@ -1,0 +1,129 @@
+{
+ "projekt": {
+  "id": "beispiel-flurstueck",
+  "bezeichnung": "Flurstueck beispiel-flurstueck"
+ },
+ "standortkontext": [],
+ "randbedingungen": {
+  "bauhuelle": {
+   "geometrie": "bauhuelle.geojson",
+   "herkunftsstatus": "ungeprueft_abgeleitet",
+   "abgeleitet_aus": "Kubatur-Studie Variante A · kontext.json sha256:8b394ab44fe9 · Rechtsfall § 30 · Bebauungsplan Nr. 4711 (Beispiel) · planungsrecht sha256:51c98240d265",
+   "stand": "2026-12-13",
+   "erzeugt_mit": {
+    "site-context": {
+     "commit": "c3775e6",
+     "zeit": "2026-12-12T09:36:00Z",
+     "sauber": true
+    },
+    "stack-suite": {
+     "commit": "87c10ca",
+     "zeit": "2026-12-13T16:21:00Z",
+     "sauber": false
+    }
+   }
+  },
+  "planungsrecht": {
+   "rechtsfall": "§ 30",
+   "quelle": {
+    "dokument": "Bebauungsplan Nr. 4711 (Beispiel)",
+    "stand": "2019-05-14",
+    "fundstelle": "Beispieldaten",
+    "hash": "sha256:51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916"
+   },
+   "werte": {
+    "grz_max": {
+     "wert": 0.35,
+     "herkunft": "festgesetzt"
+    },
+    "grz_ii_max": {
+     "wert": 0.8,
+     "herkunft": "platzhalter",
+     "begruendung": "aus der Plan-Datei, nicht als Festsetzung belegt"
+    },
+    "gfz_max": {
+     "wert": 0.9,
+     "herkunft": "festgesetzt"
+    },
+    "vollgeschosse_max": {
+     "wert": 3,
+     "herkunft": "festgesetzt"
+    },
+    "gh_max_m": {
+     "wert": 11.5,
+     "herkunft": "festgesetzt",
+     "einheit": "m"
+    },
+    "bezugspunkt_m_nhn": {
+     "wert": 38.4,
+     "herkunft": "festgesetzt",
+     "einheit": "m NHN"
+    },
+    "abstandsflaeche_faktor": {
+     "wert": 0.4,
+     "herkunft": "platzhalter",
+     "einheit": "× H",
+     "begruendung": "aus der Plan-Datei, nicht als Festsetzung belegt"
+    },
+    "abstandsflaeche_min_m": {
+     "wert": 3.0,
+     "herkunft": "platzhalter",
+     "einheit": "m",
+     "begruendung": "aus der Plan-Datei, nicht als Festsetzung belegt"
+    }
+   }
+  },
+  "gebaeudetyp": {
+   "bezeichnung": "Wohngebäude",
+   "nutzlast_kn_qm": 1.5,
+   "geschosshoehe_m": 3.0,
+   "gebaeudeklasse": "GK3"
+  },
+  "erschliessung": [
+   {
+    "art": "kern",
+    "geometrie": "erschliessung.geojson#kern-01",
+    "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW"
+   },
+   {
+    "art": "schachtzone",
+    "geometrie": "erschliessung.geojson#schacht-01",
+    "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen"
+   }
+  ]
+ },
+ "gewerke": [
+  {
+   "gewerk": "gruendung",
+   "zustand": "konventionell",
+   "begruendung": "Ortbeton — kein zirkulaeres System im Katalog"
+  },
+  {
+   "gewerk": "tragwerk",
+   "zustand": "systemisch_belegt",
+   "bausystem_ref": "sembla-hohlblockstein-i2-125",
+   "begruendung": "Pilotsystem, tragende Anwendung bis GK4 mit Pruefberichten"
+  },
+  {
+   "gewerk": "fassade",
+   "zustand": "offen",
+   "begruendung": "Zweitsystem-Onboarding laeuft"
+  },
+  {
+   "gewerk": "dach",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "innenausbau",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "tga",
+   "zustand": "offen"
+  },
+  {
+   "gewerk": "aussenanlagen",
+   "zustand": "offen"
+  }
+ ]
+}

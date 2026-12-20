@@ -1,0 +1,28 @@
+{
+ "format": "firn-bodenrichtwert",
+ "version": "0.1",
+ "datenklasse": "K1",
+ "erzeugt_am": "2026-09-12",
+ "beispieldaten": "ERFUNDEN. Keine amtliche Auskunft. Steht hier, damit der Vergleich im Residualwert prüfbar ist — derselbe Status wie bplan-4711-beispiel.txt.",
+ "punkt": {
+  "ostwert": 435002.34,
+  "nordwert": 5704300.85,
+  "crs": "EPSG:25832",
+  "herleitung": "Schwerpunkt des Flurstücks beispiel-flurstueck (kontext.json)"
+ },
+ "brw_eur_je_m2": 520.0,
+ "stichtag": "2026-01-01",
+ "zone": "Beispielzone",
+ "nutzungsart": "W",
+ "geschossflaechenzahl": 0.9,
+ "herkunft": "platzhalter",
+ "quelle": {
+  "art": "beispiel",
+  "datei": "keine — erfundener Wert",
+  "dienst": null
+ },
+ "lizenz": "dl-de/zero-2-0",
+ "feldzuordnung": {},
+ "attribute": {},
+ "vorbehalt": "Der Bodenrichtwert ist ein Lagewert für ein fiktives Richtwertgrundstück (§ 196 BauGB), kein Kaufpreis und kein Verkehrswert."
+}

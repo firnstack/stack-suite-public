@@ -1,0 +1,58 @@
+{
+ "format": "firn-kubatur-studie",
+ "version": "0.1",
+ "datenklasse": "K1",
+ "erzeugt_am": "2026-10-26",
+ "erzeugt_von": "demo/erzeuge_demo.py (erfunden, #134)",
+ "kontext": {
+  "datei": "kontext.json",
+  "sha256": "4aa5d207579f2c595a1908eb23fd8d50eb79d7989a9044743a057bf729ca01de"
+ },
+ "recht": {
+  "datei": "planungsrecht.yaml",
+  "sha256": "0a074af5e8a0f6003e1b7754f65ab7f14177a22f5cac969da3d118b860d7eb6d"
+ },
+ "varianten": [
+  {
+   "name": "Ergänzung",
+   "bestand_umgang": "ergaenzung",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      1.0,
+      -10.0
+     ],
+     "breite": 18.0,
+     "tiefe": 11.0,
+     "drehung_grad": 0,
+     "geschosse": 3,
+     "geschosshoehe_m": 3.0,
+     "dach": {
+      "form": "sattel",
+      "neigung_grad": 35.0,
+      "firstrichtung": "laengs"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Ersatzneubau",
+   "bestand_umgang": "ersatzneubau",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      0.0,
+      0.0
+     ],
+     "breite": 22.0,
+     "tiefe": 28.0,
+     "drehung_grad": 0,
+     "geschosse": 5,
+     "geschosshoehe_m": 3.0
+    }
+   ]
+  }
+ ]
+}

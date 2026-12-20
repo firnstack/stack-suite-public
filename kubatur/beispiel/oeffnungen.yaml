@@ -1,0 +1,21 @@
+format: firn-kubatur-oeffnungen
+# Gesetzt, nicht hergeleitet — wie die Erschliessung.
+# Zwei Wege, die sich ergaenzen: eine Quote je Baukoerper fuer die
+# Machbarkeitsphase, explizite Oeffnungen, sobald die Fassade steht.
+# Liegt fuer eine Wand beides vor, gewinnt die explizite Oeffnung.
+anteil:
+  K1: 0.20            # 20 % Oeffnungsanteil, Annahme fuer Wohnen
+oeffnungen:
+  - koerper: K1
+    wand: 1           # Suedfassade, hier steht die Fassade schon fest
+    breite_m: 1.26
+    hoehe_m: 1.51
+    anzahl: 12
+    art: fenster
+  - koerper: K1
+    wand: 1
+    geschoss: 1
+    breite_m: 2.01
+    hoehe_m: 2.26
+    anzahl: 1
+    art: tuer

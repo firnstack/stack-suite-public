@@ -1,0 +1,3406 @@
+{
+  "format": "firn-kubatur-kennzahlen",
+  "version": "0.2",
+  "datenklasse": "K1",
+  "gerechnet_am": "2026-12-13",
+  "gerechnet_von": "kennzahlen.py 0.2",
+  "kontext": {
+    "datei": "kontext.json",
+    "sha256": "8b394ab44fe9383d6fea3720017ac0af76933978e8771e3e733b3c6e3ecf20b7"
+  },
+  "regelwerk": {
+    "format": "firn-planungsrecht-aufgeloest",
+    "rechtsfall": "§ 30",
+    "quelle": {
+      "datei": "planungsrecht.yaml",
+      "sha256": "51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916",
+      "dokument": "Bebauungsplan Nr. 4711 (Beispiel)",
+      "stand": "2019-05-14",
+      "satzungsbeschluss_am": "2019-03-28",
+      "fundstelle": "Beispieldaten"
+    },
+    "art_der_nutzung": "WA",
+    "bauweise": "offen",
+    "grz_max": 0.35,
+    "grz_ii_max": 0.8,
+    "gfz_max": 0.9,
+    "vollgeschosse_max": 3,
+    "gh_max_m": 11.5,
+    "th_max_m": null,
+    "fh_max_m": null,
+    "abstandsflaeche_faktor": 0.4,
+    "abstandsflaeche_min_m": 3.0,
+    "abstandsflaeche_grundlage": "BauO NRW 2018 § 6",
+    "geschosshoehe_m": 3.0,
+    "bgf_je_geschossflaeche": 1,
+    "umgebung": null,
+    "herkunft": {
+      "art_der_nutzung": "festgesetzt",
+      "grz_max": "festgesetzt",
+      "grz_ii_max": "Platzhalter — aus der Plan-Datei, nicht als Festsetzung belegt",
+      "gfz_max": "festgesetzt",
+      "vollgeschosse_max": "festgesetzt",
+      "gh_max_m": "festgesetzt",
+      "abstandsflaeche_faktor": "Platzhalter — aus der Plan-Datei, nicht als Festsetzung belegt",
+      "abstandsflaeche_min_m": "Platzhalter — aus der Plan-Datei, nicht als Festsetzung belegt",
+      "geschosshoehe_m": "Platzhalter — noch nicht belegt",
+      "bgf_je_geschossflaeche": "aus der Studie übernommen",
+      "bezugspunkt_m_nhn": "festgesetzt"
+    },
+    "fundstellen": {
+      "art_der_nutzung": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Planzeichnung, Nutzungsschablone",
+        "nummer": "A1"
+      },
+      "grz_max": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Planzeichnung, Nutzungsschablone",
+        "nummer": "A1"
+      },
+      "gfz_max": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Planzeichnung, Nutzungsschablone",
+        "nummer": "A1"
+      },
+      "vollgeschosse_max": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Planzeichnung, Nutzungsschablone",
+        "nummer": "A1"
+      },
+      "gh_max_m": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Textteil",
+        "nummer": "2.2"
+      },
+      "bezugspunkt_m_nhn": {
+        "plan": "Bebauungsplan Nr. 4711 (Beispiel)",
+        "satzungsbeschluss_am": "2019-03-28",
+        "ort": "Textteil",
+        "nummer": "2.1"
+      }
+    },
+    "bezugspunkt_m_nhn": 38.4,
+    "bezugspunkt_beschreibung": "OK Gehweg Mitte Zufahrt (Beispiel)",
+    "baufenster_lokal": [
+      [
+        -27.34,
+        -21.14
+      ],
+      [
+        30.06,
+        -24.42
+      ],
+      [
+        33.34,
+        23.14
+      ],
+      [
+        -24.06,
+        26.42
+      ]
+    ],
+    "baufenster_flaeche_m2": 2740.7,
+    "baufenster_wgs84": [
+      [
+        8.0634579,
+        51.4859174
+      ],
+      [
+        8.0642851,
+        51.4858945
+      ],
+      [
+        8.0643235,
+        51.4863225
+      ],
+      [
+        8.0634964,
+        51.4863454
+      ]
+    ],
+    "baufenster_quelle": {
+      "datei": "baufenster.geojson",
+      "sha256": "dd6fecee5c584330ae592f0a36ee8712b53dd1c0e23097323fac540cb754e2c7"
+    },
+    "anrechenbare_flaechen_m2": {
+      "stellplaetze_und_zufahrten": 320.0,
+      "nebenanlagen": 45.0,
+      "tiefgarage_ausserhalb": 0.0
+    },
+    "anrechenbar_summe_m2": 365.0,
+    "abstandsflaeche": {
+      "wert": 0.4,
+      "herleitung": "§ 6 Abs. 5 Satz 1 BauO NRW: 0,4 H, mindestens 3 m",
+      "vermerk": [],
+      "nicht_gerechnet": [
+        "§ 6 Abs. 5 Satz 3 BauO NRW: zu öffentlichen Verkehrs-, Grün- und Wasserflächen in Kern- und urbanen Gebieten 0,2 H — Lage zu öffentlichen Flächen nicht modelliert",
+        "§ 6 Abs. 2 BauO NRW: Abstandsflächen auf öffentlichen Verkehrsflächen bis zur Mitte — nicht modelliert, die Fläche muss auf dem Grundstück liegen"
+      ]
+    },
+    "baunvo_fassung": {
+      "relevant": true,
+      "fassung": null,
+      "herkunft": "nicht_ableitbar",
+      "befund": "BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt"
+    },
+    "grz_ii_grenze": {
+      "wert": 0.525,
+      "vollstaendig": true,
+      "herleitung": "GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung",
+      "angabe": 0.8,
+      "guenstiger": [
+        "§ 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden.",
+        "§ 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen.",
+        "§ 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert.",
+        "§ 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten."
+      ]
+    }
+  },
+  "systemraster_mm": 125.0,
+  "nordrichtung": {
+    "konvergenz_grad": 0.0,
+    "text": "Erfundener Ort: Gitternord gleich geografisch Nord gesetzt."
+  },
+  "varianten": [
+    {
+      "name": "A",
+      "baukoerper": [
+        {
+          "id": "K1",
+          "grundflaeche_m2": 959.9,
+          "geschosse": 3,
+          "geschosshoehe_m": 3.0,
+          "hoehe_m": 9.0,
+          "gebaeudehoehe_ueber_bezug_m": 8.8,
+          "geschossflaeche_m2": 2879.6,
+          "bgf_m2": 2879.6,
+          "volumen_m3": 8638.6,
+          "gelaende_m_nhn": 38.2,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.2,
+            "ecken_m_nhn": [
+              37.8,
+              37.96,
+              38.2,
+              38.04
+            ],
+            "mittel_m_nhn": 38.0,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 47.2,
+          "firsthoehe_m_nhn": 47.2,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 9.0,
+            "firsthoehe_m": 9.0,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 959.85,
+            "brutto_projiziert_m2": 959.85,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 959.85,
+                "projiziert_m2": 959.85
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 1057.8,
+            "nicht_nord_m2": 1057.8,
+            "pflicht_modulflaeche_m2": 317.34,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 959.85,
+                "nicht_nord_m2": 959.85,
+                "pflicht_modulflaeche_m2": 287.95,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 959.85,
+                    "nicht_nord_m2": 959.85,
+                    "pflicht_modulflaeche_m2": 287.95,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 959.85,
+                    "nicht_nord_m2": 959.85,
+                    "pflicht_modulflaeche_m2": 287.95,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 959.85,
+                    "nicht_nord_m2": 959.85,
+                    "pflicht_modulflaeche_m2": 287.95,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 998.49,
+                "nicht_nord_m2": 998.49,
+                "pflicht_modulflaeche_m2": 299.55,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 998.49,
+                    "nicht_nord_m2": 998.49,
+                    "pflicht_modulflaeche_m2": 299.55,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 998.49,
+                    "nicht_nord_m2": 998.49,
+                    "pflicht_modulflaeche_m2": 299.55,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 998.49,
+                    "nicht_nord_m2": 998.49,
+                    "pflicht_modulflaeche_m2": 299.55,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 1057.8,
+                "nicht_nord_m2": 1057.8,
+                "pflicht_modulflaeche_m2": 317.34,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 1057.8,
+                    "nicht_nord_m2": 1057.8,
+                    "pflicht_modulflaeche_m2": 317.34,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 1057.8,
+                    "nicht_nord_m2": 1057.8,
+                    "pflicht_modulflaeche_m2": 317.34,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 1057.8,
+                    "nicht_nord_m2": 1057.8,
+                    "pflicht_modulflaeche_m2": 317.34,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                287.95,
+                317.34
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 3068.1,
+            "anteile_m2": {
+              "boden": 959.85,
+              "wand": 1148.4,
+              "giebel": 0.0,
+              "dach": 959.85
+            },
+            "volumen_m3": 8638.65,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.3552,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.36,
+            "tiefster_m_nhn": 37.82,
+            "hoechster_m_nhn": 38.18,
+            "punkte": 35,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 11.59,
+          "abstandsflaeche_erforderlich_m": 3.73,
+          "abstandsflaeche_erforderlich_streng_m": 3.73,
+          "abstandsflaechen": [
+            {
+              "wand": 1,
+              "laenge_m": 39.5,
+              "tiefe_m": 3.73,
+              "h_m": 9.32,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.32,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -19.75,
+                  -12.15
+                ],
+                [
+                  19.75,
+                  -12.15
+                ],
+                [
+                  19.75,
+                  -15.878
+                ],
+                [
+                  -19.75,
+                  -15.878
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 2,
+              "laenge_m": 24.3,
+              "tiefe_m": 3.65,
+              "h_m": 9.12,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.12,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  19.75,
+                  -12.15
+                ],
+                [
+                  19.75,
+                  12.15
+                ],
+                [
+                  23.398,
+                  12.15
+                ],
+                [
+                  23.398,
+                  -12.15
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 39.5,
+              "tiefe_m": 3.63,
+              "h_m": 9.08,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.08,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  19.75,
+                  12.15
+                ],
+                [
+                  -19.75,
+                  12.15
+                ],
+                [
+                  -19.75,
+                  15.782
+                ],
+                [
+                  19.75,
+                  15.782
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 24.3,
+              "tiefe_m": 3.71,
+              "h_m": 9.28,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.28,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -19.75,
+                  12.15
+                ],
+                [
+                  -19.75,
+                  -12.15
+                ],
+                [
+                  -23.462,
+                  -12.15
+                ],
+                [
+                  -23.462,
+                  12.15
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 50,
+            "rest_geschosshoehe_mm": 0
+          },
+          "ring_lokal": [
+            [
+              -19.75,
+              -12.15
+            ],
+            [
+              19.75,
+              -12.15
+            ],
+            [
+              19.75,
+              12.15
+            ],
+            [
+              -19.75,
+              12.15
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                -19.75,
+                -12.15
+              ],
+              "nach": [
+                19.75,
+                -12.15
+              ],
+              "laenge_m": 39.5,
+              "azimut_grad": 180.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 355.5
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                19.75,
+                -12.15
+              ],
+              "nach": [
+                19.75,
+                12.15
+              ],
+              "laenge_m": 24.3,
+              "azimut_grad": 90.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 218.7
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                19.75,
+                12.15
+              ],
+              "nach": [
+                -19.75,
+                12.15
+              ],
+              "laenge_m": 39.5,
+              "azimut_grad": 0.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 355.5
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                -19.75,
+                12.15
+              ],
+              "nach": [
+                -19.75,
+                -12.15
+              ],
+              "laenge_m": 24.3,
+              "azimut_grad": 270.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 218.7
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 39.5
+            },
+            {
+              "kante": 1,
+              "laenge_m": 24.3
+            },
+            {
+              "kante": 2,
+              "laenge_m": 39.5
+            },
+            {
+              "kante": 3,
+              "laenge_m": 24.3
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 47.2
+            }
+          ]
+        }
+      ],
+      "erschliessung": [
+        {
+          "id": "kern-01",
+          "art": "kern",
+          "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+          "flaeche_m2": 20.0,
+          "koerper": "K1",
+          "geschosse": 3,
+          "geschossflaeche_m2": 60.0,
+          "ring_lokal": [
+            [
+              -14.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -1.0
+            ],
+            [
+              -14.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "id": "schacht-01",
+          "art": "schachtzone",
+          "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+          "flaeche_m2": 9.0,
+          "koerper": "K1",
+          "geschosse": 3,
+          "geschossflaeche_m2": 27.0,
+          "ring_lokal": [
+            [
+              14.0,
+              8.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              14.0,
+              11.0
+            ]
+          ]
+        }
+      ],
+      "kennzahlen": {
+        "grundstueck_m2": 4076.0,
+        "grundflaeche_m2": 959.9,
+        "grz": 0.235,
+        "grz_ii": 0.325,
+        "grz_ii_grenze": {
+          "wert": 0.525,
+          "vollstaendig": true,
+          "herleitung": "GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung",
+          "angabe": 0.8,
+          "guenstiger": [
+            "§ 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden.",
+            "§ 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen.",
+            "§ 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert.",
+            "§ 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten."
+          ]
+        },
+        "bestand": {
+          "umgang": null,
+          "gewaehlt": false,
+          "lesart": "unbekannt",
+          "bebaut": null,
+          "warum": "das Kontextmodell fuehrt keinen Bestand (aelteres Format oder synthetisches Modell)",
+          "abbruch": false
+        },
+        "anrechenbare_flaechen_m2": 365.0,
+        "geschossflaeche_m2": 2879.6,
+        "gfz": 0.706,
+        "bgf_m2": 2879.6,
+        "brutto_rauminhalt_m3": 8638.7,
+        "hoehe_max_m": 9.0,
+        "firsthoehe_max_m": 9.0,
+        "gelaende_gefaelle_max_m": 0.36,
+        "huellflaeche_m2": 3068.1,
+        "umbautes_volumen_m3": 8638.7,
+        "a_v_je_m": 0.3552,
+        "dachflaeche_brutto_geneigt_m2": 959.9,
+        "dachflaeche_brutto_projiziert_m2": 959.9,
+        "gebaeudehoehe_max_m": 8.8,
+        "kontext_hoehe_median_m": 12.1,
+        "kontext_hoehe_max_m": 17.9,
+        "hoehe_zu_kontext": 0.74,
+        "hoehe_okff_m": 6.2,
+        "gebaeudeklasse": "GK3",
+        "gebaeudeklasse_herkunft": "abgeleitet — OKFF höchstes Geschoss 6.20 m über Gelände, § 2 Abs. 3 BauO NRW",
+        "gebaeudeklasse_besser_moeglich": "GK1 (freistehend) oder GK2, wenn höchstens zwei Nutzungseinheiten mit zusammen nicht mehr als 400 m²",
+        "gebaeudeklasse_vorbehalt": "Erdgeschossfußboden auf dem höchsten Geländepunkt an den Ecken angenommen, gemessen über dem Mittel des natürlichen Geländes; setzt der Entwurf das Erdgeschoss höher (Sockel), liegt der Wert zu niedrig, und eine festgesetzte Geländeoberfläche (§ 2 Abs. 4 BauO NRW) ist nicht berücksichtigt; Zahl der Nutzungseinheiten nicht bekannt",
+        "erschliessungsflaeche_m2": 29.0,
+        "erschliessung_geschossflaeche_m2": 87.0,
+        "erschliessung_anteil_gf": 0.03,
+        "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+      },
+      "befunde": [
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Bestand",
+          "text": "Ob auf dem Grundstück schon etwas steht, ist unbekannt — GRZ und GFZ sind ohne Bestand gerechnet und insoweit zu günstig"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "BauNVO-Fassung",
+          "text": "BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt"
+        },
+        {
+          "art": "gelb",
+          "koerper": "K1",
+          "regel": "Systemraster",
+          "text": "Maße gehen im 125-mm-Raster nicht auf — beim Füllen mit gerasterten Bauteilen bleibt ein Rest"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K1",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 288 bis 317 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": null,
+          "regel": "Solarpflicht",
+          "text": "Solarpflicht: Festlegungen durch örtliche Bauvorschrift oder Bebauungsplan gehen vor (§ 42a Abs. 1 Satz 3 BauO NRW) und können mehr verlangen — sie sind nicht geprüft",
+          "immer": true
+        }
+      ],
+      "ampel": "gelb"
+    },
+    {
+      "name": "B",
+      "baukoerper": [
+        {
+          "id": "K1",
+          "grundflaeche_m2": 352.0,
+          "geschosse": 4,
+          "geschosshoehe_m": 3.0,
+          "hoehe_m": 12.0,
+          "gebaeudehoehe_ueber_bezug_m": 11.66,
+          "geschossflaeche_m2": 1408.0,
+          "bgf_m2": 1408.0,
+          "volumen_m3": 4224.0,
+          "gelaende_m_nhn": 38.06,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.06,
+            "ecken_m_nhn": [
+              37.74,
+              37.88,
+              38.06,
+              37.96
+            ],
+            "mittel_m_nhn": 37.91,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 50.06,
+          "firsthoehe_m_nhn": 50.06,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 12.0,
+            "firsthoehe_m": 12.0,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 352.0,
+            "brutto_projiziert_m2": 352.0,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 352.0,
+                "projiziert_m2": 352.0
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 411.25,
+            "nicht_nord_m2": 411.25,
+            "pflicht_modulflaeche_m2": 123.38,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 352.0,
+                "nicht_nord_m2": 352.0,
+                "pflicht_modulflaeche_m2": 105.6,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 352.0,
+                    "nicht_nord_m2": 352.0,
+                    "pflicht_modulflaeche_m2": 105.6,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 352.0,
+                    "nicht_nord_m2": 352.0,
+                    "pflicht_modulflaeche_m2": 105.6,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 352.0,
+                    "nicht_nord_m2": 352.0,
+                    "pflicht_modulflaeche_m2": 105.6,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 375.16,
+                "nicht_nord_m2": 375.16,
+                "pflicht_modulflaeche_m2": 112.55,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 375.16,
+                    "nicht_nord_m2": 375.16,
+                    "pflicht_modulflaeche_m2": 112.55,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 375.16,
+                    "nicht_nord_m2": 375.16,
+                    "pflicht_modulflaeche_m2": 112.55,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 375.16,
+                    "nicht_nord_m2": 375.16,
+                    "pflicht_modulflaeche_m2": 112.55,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 411.25,
+                "nicht_nord_m2": 411.25,
+                "pflicht_modulflaeche_m2": 123.38,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 411.25,
+                    "nicht_nord_m2": 411.25,
+                    "pflicht_modulflaeche_m2": 123.38,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 411.25,
+                    "nicht_nord_m2": 411.25,
+                    "pflicht_modulflaeche_m2": 123.38,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 411.25,
+                    "nicht_nord_m2": 411.25,
+                    "pflicht_modulflaeche_m2": 123.38,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                105.6,
+                123.38
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 1616.0,
+            "anteile_m2": {
+              "boden": 352.0,
+              "wand": 912.0,
+              "giebel": 0.0,
+              "dach": 352.0
+            },
+            "volumen_m3": 4224.0,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.3826,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.18,
+            "tiefster_m_nhn": 37.8,
+            "hoechster_m_nhn": 37.98,
+            "punkte": 12,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 8.22,
+          "abstandsflaeche_erforderlich_m": 4.9,
+          "abstandsflaeche_erforderlich_streng_m": 4.9,
+          "abstandsflaechen": [
+            {
+              "wand": 1,
+              "laenge_m": 22.0,
+              "tiefe_m": 4.9,
+              "h_m": 12.25,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.25,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -22.10351314290978,
+                  -13.105988258890374
+                ],
+                [
+                  -0.22403144480776627,
+                  -10.806362067001999
+                ],
+                [
+                  0.28815802520373557,
+                  -15.679519354306539
+                ],
+                [
+                  -21.591323672898277,
+                  -17.979145546194914
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 2,
+              "laenge_m": 16.0,
+              "tiefe_m": 4.84,
+              "h_m": 12.09,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.09,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -0.22403144480776627,
+                  -10.806362067001999
+                ],
+                [
+                  -1.8964868570902218,
+                  5.105988258890374
+                ],
+                [
+                  2.9130210289107485,
+                  5.611487907252746
+                ],
+                [
+                  4.5854764411932045,
+                  -10.300862418639626
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 22.0,
+              "tiefe_m": 4.82,
+              "h_m": 12.05,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.05,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -1.8964868570902218,
+                  5.105988258890374
+                ],
+                [
+                  -23.775968555192232,
+                  2.8063620670019986
+                ],
+                [
+                  -24.279795748142323,
+                  7.599957602677076
+                ],
+                [
+                  -2.4003140500403113,
+                  9.899583794565451
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 16.0,
+              "tiefe_m": 4.88,
+              "h_m": 12.21,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.21,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -23.775968555192232,
+                  2.8063620670019986
+                ],
+                [
+                  -22.10351314290978,
+                  -13.105988258890374
+                ],
+                [
+                  -26.96075807988843,
+                  -13.616505273489592
+                ],
+                [
+                  -28.63321349217088,
+                  2.29584505240278
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 0,
+            "rest_geschosshoehe_mm": 0
+          },
+          "ring_lokal": [
+            [
+              -22.1,
+              -13.11
+            ],
+            [
+              -0.22,
+              -10.81
+            ],
+            [
+              -1.9,
+              5.11
+            ],
+            [
+              -23.78,
+              2.81
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                -22.104,
+                -13.106
+              ],
+              "nach": [
+                -0.224,
+                -10.806
+              ],
+              "laenge_m": 22.0,
+              "azimut_grad": 174.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 264.0
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                -0.224,
+                -10.806
+              ],
+              "nach": [
+                -1.896,
+                5.106
+              ],
+              "laenge_m": 16.0,
+              "azimut_grad": 84.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 192.0
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                -1.896,
+                5.106
+              ],
+              "nach": [
+                -23.776,
+                2.806
+              ],
+              "laenge_m": 22.0,
+              "azimut_grad": 354.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 264.0
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                -23.776,
+                2.806
+              ],
+              "nach": [
+                -22.104,
+                -13.106
+              ],
+              "laenge_m": 16.0,
+              "azimut_grad": 264.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 192.0
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 22.0
+            },
+            {
+              "kante": 1,
+              "laenge_m": 16.0
+            },
+            {
+              "kante": 2,
+              "laenge_m": 22.0
+            },
+            {
+              "kante": 3,
+              "laenge_m": 16.0
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 50.06
+            }
+          ]
+        },
+        {
+          "id": "K2",
+          "grundflaeche_m2": 252.0,
+          "geschosse": 3,
+          "geschosshoehe_m": 3.0,
+          "hoehe_m": 9.0,
+          "gebaeudehoehe_ueber_bezug_m": 8.94,
+          "geschossflaeche_m2": 756.0,
+          "bgf_m2": 756.0,
+          "volumen_m3": 2268.0,
+          "gelaende_m_nhn": 38.34,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.34,
+            "ecken_m_nhn": [
+              38.04,
+              38.16,
+              38.34,
+              38.2
+            ],
+            "mittel_m_nhn": 38.19,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 47.34,
+          "firsthoehe_m_nhn": 47.34,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 9.0,
+            "firsthoehe_m": 9.0,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 252.0,
+            "brutto_projiziert_m2": 252.0,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 252.0,
+                "projiziert_m2": 252.0
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 302.25,
+            "nicht_nord_m2": 302.25,
+            "pflicht_modulflaeche_m2": 90.67,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 252.0,
+                "nicht_nord_m2": 252.0,
+                "pflicht_modulflaeche_m2": 75.6,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 252.0,
+                    "nicht_nord_m2": 252.0,
+                    "pflicht_modulflaeche_m2": 75.6,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 252.0,
+                    "nicht_nord_m2": 252.0,
+                    "pflicht_modulflaeche_m2": 75.6,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 252.0,
+                    "nicht_nord_m2": 252.0,
+                    "pflicht_modulflaeche_m2": 75.6,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 271.56,
+                "nicht_nord_m2": 271.56,
+                "pflicht_modulflaeche_m2": 81.47,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 271.56,
+                    "nicht_nord_m2": 271.56,
+                    "pflicht_modulflaeche_m2": 81.47,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 271.56,
+                    "nicht_nord_m2": 271.56,
+                    "pflicht_modulflaeche_m2": 81.47,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 271.56,
+                    "nicht_nord_m2": 271.56,
+                    "pflicht_modulflaeche_m2": 81.47,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 302.25,
+                "nicht_nord_m2": 302.25,
+                "pflicht_modulflaeche_m2": 90.67,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 302.25,
+                    "nicht_nord_m2": 302.25,
+                    "pflicht_modulflaeche_m2": 90.67,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 302.25,
+                    "nicht_nord_m2": 302.25,
+                    "pflicht_modulflaeche_m2": 90.67,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 302.25,
+                    "nicht_nord_m2": 302.25,
+                    "pflicht_modulflaeche_m2": 90.67,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                75.6,
+                90.67
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 1080.0,
+            "anteile_m2": {
+              "boden": 252.0,
+              "wand": 576.0,
+              "giebel": 0.0,
+              "dach": 252.0
+            },
+            "volumen_m3": 2268.0,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.4762,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.16,
+            "tiefster_m_nhn": 38.1,
+            "hoechster_m_nhn": 38.26,
+            "punkte": 11,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 10.98,
+          "abstandsflaeche_erforderlich_m": 3.7,
+          "abstandsflaeche_erforderlich_streng_m": 3.7,
+          "abstandsflaechen": [
+            {
+              "wand": 1,
+              "laenge_m": 18.0,
+              "tiefe_m": 3.7,
+              "h_m": 9.24,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.24,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  7.7810021845591155,
+                  2.0975905630132052
+                ],
+                [
+                  25.682396301188035,
+                  3.979102901830969
+                ],
+                [
+                  26.06873350142528,
+                  0.30334997654983065
+                ],
+                [
+                  8.167339384796364,
+                  -1.5781623622679333
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            },
+            {
+              "wand": 2,
+              "laenge_m": 14.0,
+              "tiefe_m": 3.64,
+              "h_m": 9.09,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.09,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  25.682396301188035,
+                  3.979102901830969
+                ],
+                [
+                  24.218997815440886,
+                  17.902409436986794
+                ],
+                [
+                  27.83507942699993,
+                  18.28247492942798
+                ],
+                [
+                  29.298477912747078,
+                  4.3591683942721575
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 18.0,
+              "tiefe_m": 3.63,
+              "h_m": 9.07,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.07,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  24.218997815440886,
+                  17.902409436986794
+                ],
+                [
+                  6.317603698811967,
+                  16.02089709816903
+                ],
+                [
+                  5.93837443407692,
+                  19.629022534565127
+                ],
+                [
+                  23.839768550705838,
+                  21.51053487338289
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 14.0,
+              "tiefe_m": 3.69,
+              "h_m": 9.22,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.22,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  6.317603698811967,
+                  16.02089709816903
+                ],
+                [
+                  7.7810021845591155,
+                  2.0975905630132052
+                ],
+                [
+                  4.113205434440923,
+                  1.712089590482099
+                ],
+                [
+                  2.6498069486937736,
+                  15.635396125637923
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 0,
+            "rest_geschosshoehe_mm": 0
+          },
+          "ring_lokal": [
+            [
+              7.78,
+              2.1
+            ],
+            [
+              25.68,
+              3.98
+            ],
+            [
+              24.22,
+              17.9
+            ],
+            [
+              6.32,
+              16.02
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                7.781,
+                2.098
+              ],
+              "nach": [
+                25.682,
+                3.979
+              ],
+              "laenge_m": 18.0,
+              "azimut_grad": 174.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 162.0
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                25.682,
+                3.979
+              ],
+              "nach": [
+                24.219,
+                17.902
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 84.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 126.0
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                24.219,
+                17.902
+              ],
+              "nach": [
+                6.318,
+                16.021
+              ],
+              "laenge_m": 18.0,
+              "azimut_grad": 354.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 162.0
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                6.318,
+                16.021
+              ],
+              "nach": [
+                7.781,
+                2.098
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 264.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 126.0
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 18.0
+            },
+            {
+              "kante": 1,
+              "laenge_m": 14.0
+            },
+            {
+              "kante": 2,
+              "laenge_m": 18.0
+            },
+            {
+              "kante": 3,
+              "laenge_m": 14.0
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 47.34
+            }
+          ]
+        }
+      ],
+      "erschliessung": [
+        {
+          "id": "kern-01",
+          "art": "kern",
+          "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+          "flaeche_m2": 20.0,
+          "koerper": "K1",
+          "geschosse": 4,
+          "geschossflaeche_m2": 80.0,
+          "ring_lokal": [
+            [
+              -14.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -1.0
+            ],
+            [
+              -14.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "id": "schacht-01",
+          "art": "schachtzone",
+          "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+          "flaeche_m2": 9.0,
+          "koerper": "K2",
+          "geschosse": 3,
+          "geschossflaeche_m2": 27.0,
+          "ring_lokal": [
+            [
+              14.0,
+              8.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              14.0,
+              11.0
+            ]
+          ]
+        }
+      ],
+      "kennzahlen": {
+        "grundstueck_m2": 4076.0,
+        "grundflaeche_m2": 604.0,
+        "grz": 0.148,
+        "grz_ii": 0.238,
+        "grz_ii_grenze": {
+          "wert": 0.525,
+          "vollstaendig": true,
+          "herleitung": "GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung",
+          "angabe": 0.8,
+          "guenstiger": [
+            "§ 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden.",
+            "§ 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen.",
+            "§ 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert.",
+            "§ 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten."
+          ]
+        },
+        "bestand": {
+          "umgang": null,
+          "gewaehlt": false,
+          "lesart": "unbekannt",
+          "bebaut": null,
+          "warum": "das Kontextmodell fuehrt keinen Bestand (aelteres Format oder synthetisches Modell)",
+          "abbruch": false
+        },
+        "anrechenbare_flaechen_m2": 365.0,
+        "geschossflaeche_m2": 2164.0,
+        "gfz": 0.531,
+        "bgf_m2": 2164.0,
+        "brutto_rauminhalt_m3": 6492.0,
+        "hoehe_max_m": 12.0,
+        "firsthoehe_max_m": 12.0,
+        "gelaende_gefaelle_max_m": 0.18,
+        "huellflaeche_m2": 2696.0,
+        "umbautes_volumen_m3": 6492.0,
+        "a_v_je_m": 0.4153,
+        "dachflaeche_brutto_geneigt_m2": 604.0,
+        "dachflaeche_brutto_projiziert_m2": 604.0,
+        "gebaeudehoehe_max_m": 11.66,
+        "kontext_hoehe_median_m": 12.1,
+        "kontext_hoehe_max_m": 17.9,
+        "hoehe_zu_kontext": 0.99,
+        "hoehe_okff_m": 9.15,
+        "gebaeudeklasse": "GK5",
+        "gebaeudeklasse_herkunft": "abgeleitet — OKFF höchstes Geschoss 9.15 m über Gelände, § 2 Abs. 3 BauO NRW",
+        "gebaeudeklasse_besser_moeglich": "GK4, wenn jede Nutzungseinheit in einem Geschoss nicht mehr als 400 m² hat (nutzungseinheit_max_m2 in der Studie setzen)",
+        "gebaeudeklasse_vorbehalt": "Erdgeschossfußboden auf dem höchsten Geländepunkt an den Ecken angenommen, gemessen über dem Mittel des natürlichen Geländes; setzt der Entwurf das Erdgeschoss höher (Sockel), liegt der Wert zu niedrig, und eine festgesetzte Geländeoberfläche (§ 2 Abs. 4 BauO NRW) ist nicht berücksichtigt; Größe der Nutzungseinheiten nicht bekannt, deshalb die strengere Klasse angesetzt",
+        "erschliessungsflaeche_m2": 29.0,
+        "erschliessung_geschossflaeche_m2": 107.0,
+        "erschliessung_anteil_gf": 0.049,
+        "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+      },
+      "befunde": [
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Vollgeschosse",
+          "text": "4 Geschosse, zulässig 3"
+        },
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Gebäudehöhe",
+          "text": "GH 11.66 m über Bezugspunkt, über dem festgesetzten Höchstwert von 11.5 m"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Bestand",
+          "text": "Ob auf dem Grundstück schon etwas steht, ist unbekannt — GRZ und GFZ sind ohne Bestand gerechnet und insoweit zu günstig"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "BauNVO-Fassung",
+          "text": "BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K1",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 106 bis 123 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K2",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 76 bis 91 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": null,
+          "regel": "Solarpflicht",
+          "text": "Solarpflicht: Festlegungen durch örtliche Bauvorschrift oder Bebauungsplan gehen vor (§ 42a Abs. 1 Satz 3 BauO NRW) und können mehr verlangen — sie sind nicht geprüft",
+          "immer": true
+        }
+      ],
+      "ampel": "rot"
+    },
+    {
+      "name": "C",
+      "baukoerper": [
+        {
+          "id": "K1",
+          "grundflaeche_m2": 1768.0,
+          "geschosse": 6,
+          "geschosshoehe_m": 3.2,
+          "hoehe_m": 19.2,
+          "gebaeudehoehe_ueber_bezug_m": 19.08,
+          "geschossflaeche_m2": 10608.0,
+          "bgf_m2": 10608.0,
+          "volumen_m3": 33945.6,
+          "gelaende_m_nhn": 38.28,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.28,
+            "ecken_m_nhn": [
+              37.72,
+              37.92,
+              38.28,
+              38.08
+            ],
+            "mittel_m_nhn": 38.0,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 57.48,
+          "firsthoehe_m_nhn": 57.48,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 19.2,
+            "firsthoehe_m": 19.2,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 1768.0,
+            "brutto_projiziert_m2": 1768.0,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 1768.0,
+                "projiziert_m2": 1768.0
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 1899.25,
+            "nicht_nord_m2": 1899.25,
+            "pflicht_modulflaeche_m2": 569.77,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 1768.0,
+                "nicht_nord_m2": 1768.0,
+                "pflicht_modulflaeche_m2": 530.4,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 1768.0,
+                    "nicht_nord_m2": 1768.0,
+                    "pflicht_modulflaeche_m2": 530.4,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 1768.0,
+                    "nicht_nord_m2": 1768.0,
+                    "pflicht_modulflaeche_m2": 530.4,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 1768.0,
+                    "nicht_nord_m2": 1768.0,
+                    "pflicht_modulflaeche_m2": 530.4,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 1819.96,
+                "nicht_nord_m2": 1819.96,
+                "pflicht_modulflaeche_m2": 545.99,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 1819.96,
+                    "nicht_nord_m2": 1819.96,
+                    "pflicht_modulflaeche_m2": 545.99,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 1819.96,
+                    "nicht_nord_m2": 1819.96,
+                    "pflicht_modulflaeche_m2": 545.99,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 1819.96,
+                    "nicht_nord_m2": 1819.96,
+                    "pflicht_modulflaeche_m2": 545.99,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 1899.25,
+                "nicht_nord_m2": 1899.25,
+                "pflicht_modulflaeche_m2": 569.77,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 1899.25,
+                    "nicht_nord_m2": 1899.25,
+                    "pflicht_modulflaeche_m2": 569.77,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 1899.25,
+                    "nicht_nord_m2": 1899.25,
+                    "pflicht_modulflaeche_m2": 569.77,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 1899.25,
+                    "nicht_nord_m2": 1899.25,
+                    "pflicht_modulflaeche_m2": 569.77,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                530.4,
+                569.77
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 6838.4,
+            "anteile_m2": {
+              "boden": 1768.0,
+              "wand": 3302.4,
+              "giebel": 0.0,
+              "dach": 1768.0
+            },
+            "volumen_m3": 33945.6,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.2015,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.56,
+            "tiefster_m_nhn": 37.72,
+            "hoechster_m_nhn": 38.28,
+            "punkte": 77,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 5.02,
+          "abstandsflaeche_erforderlich_m": 7.86,
+          "abstandsflaeche_erforderlich_streng_m": 7.86,
+          "abstandsflaechen": [
+            {
+              "wand": 1,
+              "laenge_m": 52.0,
+              "tiefe_m": 7.86,
+              "h_m": 19.66,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.46,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -26.0,
+                  -17.0
+                ],
+                [
+                  26.0,
+                  -17.0
+                ],
+                [
+                  26.0,
+                  -24.864
+                ],
+                [
+                  -26.0,
+                  -24.864
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 2,
+              "laenge_m": 34.0,
+              "tiefe_m": 7.75,
+              "h_m": 19.38,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.18,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  26.0,
+                  -17.0
+                ],
+                [
+                  26.0,
+                  17.0
+                ],
+                [
+                  33.752,
+                  17.0
+                ],
+                [
+                  33.752,
+                  -17.0
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 52.0,
+              "tiefe_m": 7.72,
+              "h_m": 19.3,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.1,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  26.0,
+                  17.0
+                ],
+                [
+                  -26.0,
+                  17.0
+                ],
+                [
+                  -26.0,
+                  24.72
+                ],
+                [
+                  26.0,
+                  24.72
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 34.0,
+              "tiefe_m": 7.83,
+              "h_m": 19.58,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.38,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -26.0,
+                  17.0
+                ],
+                [
+                  -26.0,
+                  -17.0
+                ],
+                [
+                  -33.832,
+                  -17.0
+                ],
+                [
+                  -33.832,
+                  17.0
+                ]
+              ],
+              "auf_grundstueck": false,
+              "koerper": "K1"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 0,
+            "rest_geschosshoehe_mm": 50
+          },
+          "ring_lokal": [
+            [
+              -26.0,
+              -17.0
+            ],
+            [
+              26.0,
+              -17.0
+            ],
+            [
+              26.0,
+              17.0
+            ],
+            [
+              -26.0,
+              17.0
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                -26.0,
+                -17.0
+              ],
+              "nach": [
+                26.0,
+                -17.0
+              ],
+              "laenge_m": 52.0,
+              "azimut_grad": 180.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 998.4
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                26.0,
+                -17.0
+              ],
+              "nach": [
+                26.0,
+                17.0
+              ],
+              "laenge_m": 34.0,
+              "azimut_grad": 90.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 652.8
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                26.0,
+                17.0
+              ],
+              "nach": [
+                -26.0,
+                17.0
+              ],
+              "laenge_m": 52.0,
+              "azimut_grad": 0.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 998.4
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                -26.0,
+                17.0
+              ],
+              "nach": [
+                -26.0,
+                -17.0
+              ],
+              "laenge_m": 34.0,
+              "azimut_grad": 270.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 652.8
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 52.0
+            },
+            {
+              "kante": 1,
+              "laenge_m": 34.0
+            },
+            {
+              "kante": 2,
+              "laenge_m": 52.0
+            },
+            {
+              "kante": 3,
+              "laenge_m": 34.0
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 57.48
+            }
+          ]
+        }
+      ],
+      "erschliessung": [
+        {
+          "id": "kern-01",
+          "art": "kern",
+          "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+          "flaeche_m2": 20.0,
+          "koerper": "K1",
+          "geschosse": 6,
+          "geschossflaeche_m2": 120.0,
+          "ring_lokal": [
+            [
+              -14.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -1.0
+            ],
+            [
+              -14.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "id": "schacht-01",
+          "art": "schachtzone",
+          "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+          "flaeche_m2": 9.0,
+          "koerper": "K1",
+          "geschosse": 6,
+          "geschossflaeche_m2": 54.0,
+          "ring_lokal": [
+            [
+              14.0,
+              8.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              14.0,
+              11.0
+            ]
+          ]
+        }
+      ],
+      "kennzahlen": {
+        "grundstueck_m2": 4076.0,
+        "grundflaeche_m2": 1768.0,
+        "grz": 0.434,
+        "grz_ii": 0.523,
+        "grz_ii_grenze": {
+          "wert": 0.525,
+          "vollstaendig": true,
+          "herleitung": "GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung",
+          "angabe": 0.8,
+          "guenstiger": [
+            "§ 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden.",
+            "§ 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen.",
+            "§ 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert.",
+            "§ 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten."
+          ]
+        },
+        "bestand": {
+          "umgang": null,
+          "gewaehlt": false,
+          "lesart": "unbekannt",
+          "bebaut": null,
+          "warum": "das Kontextmodell fuehrt keinen Bestand (aelteres Format oder synthetisches Modell)",
+          "abbruch": false
+        },
+        "anrechenbare_flaechen_m2": 365.0,
+        "geschossflaeche_m2": 10608.0,
+        "gfz": 2.603,
+        "bgf_m2": 10608.0,
+        "brutto_rauminhalt_m3": 33945.6,
+        "hoehe_max_m": 19.2,
+        "firsthoehe_max_m": 19.2,
+        "gelaende_gefaelle_max_m": 0.56,
+        "huellflaeche_m2": 6838.4,
+        "umbautes_volumen_m3": 33945.6,
+        "a_v_je_m": 0.2015,
+        "dachflaeche_brutto_geneigt_m2": 1768.0,
+        "dachflaeche_brutto_projiziert_m2": 1768.0,
+        "gebaeudehoehe_max_m": 19.08,
+        "kontext_hoehe_median_m": 12.1,
+        "kontext_hoehe_max_m": 17.9,
+        "hoehe_zu_kontext": 1.59,
+        "hoehe_okff_m": 16.28,
+        "gebaeudeklasse": "GK5",
+        "gebaeudeklasse_herkunft": "abgeleitet — OKFF höchstes Geschoss 16.28 m über Gelände (> 13 m), § 2 Abs. 3 BauO NRW",
+        "gebaeudeklasse_besser_moeglich": null,
+        "gebaeudeklasse_vorbehalt": "Erdgeschossfußboden auf dem höchsten Geländepunkt an den Ecken angenommen, gemessen über dem Mittel des natürlichen Geländes; setzt der Entwurf das Erdgeschoss höher (Sockel), liegt der Wert zu niedrig, und eine festgesetzte Geländeoberfläche (§ 2 Abs. 4 BauO NRW) ist nicht berücksichtigt",
+        "erschliessungsflaeche_m2": 29.0,
+        "erschliessung_geschossflaeche_m2": 174.0,
+        "erschliessung_anteil_gf": 0.016,
+        "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+      },
+      "befunde": [
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Baugrenze",
+          "text": "1 Grundriss-Ecke(n) außerhalb des Baufensters"
+        },
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Abstandsfläche",
+          "text": "Abstandsfläche von Wand 4 liegt nicht vollständig auf dem Grundstück (Tiefe 7,83 m = 0,4 × H; H = 19,20 m Wandhöhe + 0,38 m Zuschlag am Hang nach § 6 Abs. 4 Sätze 4 und 5)"
+        },
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Vollgeschosse",
+          "text": "6 Geschosse, zulässig 3"
+        },
+        {
+          "art": "rot",
+          "koerper": "K1",
+          "regel": "Gebäudehöhe",
+          "text": "GH 19.08 m über Bezugspunkt, über dem festgesetzten Höchstwert von 11.5 m"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Bestand",
+          "text": "Ob auf dem Grundstück schon etwas steht, ist unbekannt — GRZ und GFZ sind ohne Bestand gerechnet und insoweit zu günstig"
+        },
+        {
+          "art": "rot",
+          "koerper": null,
+          "regel": "GRZ",
+          "text": "GRZ 0.434 über dem festgesetzten Höchstwert von 0.35"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "BauNVO-Fassung",
+          "text": "BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt"
+        },
+        {
+          "art": "rot",
+          "koerper": null,
+          "regel": "GFZ",
+          "text": "GFZ 2.603 über dem festgesetzten Höchstwert von 0.9"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Kontext",
+          "text": "Höhe 19.2 m überragt das höchste Gebäude der Umgebung (17.9 m) (prägende Bebauung ab 50 m² Grundfläche); die Umgebungswerte sind Firsthöhen"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K1",
+          "regel": "Gelände",
+          "text": "das Gelände fällt unter dem Baukörper um 0.56 m — der Körper steht auf dem höchsten Geländepunkt an den Ecken"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K1",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 530 bis 570 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": null,
+          "regel": "Solarpflicht",
+          "text": "Solarpflicht: Festlegungen durch örtliche Bauvorschrift oder Bebauungsplan gehen vor (§ 42a Abs. 1 Satz 3 BauO NRW) und können mehr verlangen — sie sind nicht geprüft",
+          "immer": true
+        }
+      ],
+      "ampel": "rot"
+    },
+    {
+      "name": "D",
+      "baukoerper": [
+        {
+          "id": "K1",
+          "grundflaeche_m2": 336.0,
+          "geschosse": 3,
+          "geschosshoehe_m": 3.0,
+          "hoehe_m": 9.0,
+          "gebaeudehoehe_ueber_bezug_m": 8.68,
+          "geschossflaeche_m2": 1008.0,
+          "bgf_m2": 1008.0,
+          "volumen_m3": 3024.0,
+          "gelaende_m_nhn": 38.08,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.08,
+            "ecken_m_nhn": [
+              37.8,
+              37.9,
+              38.08,
+              37.98
+            ],
+            "mittel_m_nhn": 37.94,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 47.08,
+          "firsthoehe_m_nhn": 47.08,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 9.0,
+            "firsthoehe_m": 9.0,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 336.0,
+            "brutto_projiziert_m2": 336.0,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 336.0,
+                "projiziert_m2": 336.0
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 395.25,
+            "nicht_nord_m2": 395.25,
+            "pflicht_modulflaeche_m2": 118.57,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 336.0,
+                "nicht_nord_m2": 336.0,
+                "pflicht_modulflaeche_m2": 100.8,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 336.0,
+                    "nicht_nord_m2": 336.0,
+                    "pflicht_modulflaeche_m2": 100.8,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 336.0,
+                    "nicht_nord_m2": 336.0,
+                    "pflicht_modulflaeche_m2": 100.8,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 336.0,
+                    "nicht_nord_m2": 336.0,
+                    "pflicht_modulflaeche_m2": 100.8,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 359.16,
+                "nicht_nord_m2": 359.16,
+                "pflicht_modulflaeche_m2": 107.75,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 359.16,
+                    "nicht_nord_m2": 359.16,
+                    "pflicht_modulflaeche_m2": 107.75,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 359.16,
+                    "nicht_nord_m2": 359.16,
+                    "pflicht_modulflaeche_m2": 107.75,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 359.16,
+                    "nicht_nord_m2": 359.16,
+                    "pflicht_modulflaeche_m2": 107.75,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 395.25,
+                "nicht_nord_m2": 395.25,
+                "pflicht_modulflaeche_m2": 118.57,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 395.25,
+                    "nicht_nord_m2": 395.25,
+                    "pflicht_modulflaeche_m2": 118.57,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 395.25,
+                    "nicht_nord_m2": 395.25,
+                    "pflicht_modulflaeche_m2": 118.57,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 395.25,
+                    "nicht_nord_m2": 395.25,
+                    "pflicht_modulflaeche_m2": 118.57,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                100.8,
+                118.57
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 1356.0,
+            "anteile_m2": {
+              "boden": 336.0,
+              "wand": 684.0,
+              "giebel": 0.0,
+              "dach": 336.0
+            },
+            "volumen_m3": 3024.0,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.4484,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.14,
+            "tiefster_m_nhn": 37.86,
+            "hoechster_m_nhn": 38.0,
+            "punkte": 10,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 11.83,
+          "abstandsflaeche_erforderlich_m": 3.69,
+          "abstandsflaeche_erforderlich_streng_m": 3.69,
+          "abstandsflaechen": [
+            {
+              "wand": 1,
+              "laenge_m": 24.0,
+              "tiefe_m": 3.69,
+              "h_m": 9.23,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.23,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -20.0,
+                  -9.0
+                ],
+                [
+                  4.0,
+                  -9.0
+                ],
+                [
+                  4.0,
+                  -12.692
+                ],
+                [
+                  -20.0,
+                  -12.692
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 24.0,
+              "tiefe_m": 3.62,
+              "h_m": 9.05,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.05,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  4.0,
+                  5.0
+                ],
+                [
+                  -20.0,
+                  5.0
+                ],
+                [
+                  -20.0,
+                  8.620000000000001
+                ],
+                [
+                  4.0,
+                  8.620000000000001
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 14.0,
+              "tiefe_m": 3.68,
+              "h_m": 9.19,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.19,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -20.0,
+                  5.0
+                ],
+                [
+                  -20.0,
+                  -9.0
+                ],
+                [
+                  -23.676000000000002,
+                  -9.0
+                ],
+                [
+                  -23.676000000000002,
+                  5.0
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K1"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 0,
+            "rest_geschosshoehe_mm": 0
+          },
+          "ring_lokal": [
+            [
+              -20.0,
+              -9.0
+            ],
+            [
+              4.0,
+              -9.0
+            ],
+            [
+              4.0,
+              5.0
+            ],
+            [
+              -20.0,
+              5.0
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                -20.0,
+                -9.0
+              ],
+              "nach": [
+                4.0,
+                -9.0
+              ],
+              "laenge_m": 24.0,
+              "azimut_grad": 180.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 216.0
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                4.0,
+                -9.0
+              ],
+              "nach": [
+                4.0,
+                5.0
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 90.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 126.0
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                4.0,
+                5.0
+              ],
+              "nach": [
+                -20.0,
+                5.0
+              ],
+              "laenge_m": 24.0,
+              "azimut_grad": 0.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 216.0
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                -20.0,
+                5.0
+              ],
+              "nach": [
+                -20.0,
+                -9.0
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 270.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 126.0
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 24.0
+            },
+            {
+              "kante": 1,
+              "laenge_m": 14.0
+            },
+            {
+              "kante": 2,
+              "laenge_m": 24.0
+            },
+            {
+              "kante": 3,
+              "laenge_m": 14.0
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 47.08
+            }
+          ]
+        },
+        {
+          "id": "K2",
+          "grundflaeche_m2": 224.0,
+          "geschosse": 3,
+          "geschosshoehe_m": 3.0,
+          "hoehe_m": 9.0,
+          "gebaeudehoehe_ueber_bezug_m": 8.82,
+          "geschossflaeche_m2": 672.0,
+          "bgf_m2": 672.0,
+          "volumen_m3": 2016.0,
+          "gelaende_m_nhn": 38.22,
+          "hoehenbezug": {
+            "basis_m_nhn": 38.22,
+            "ecken_m_nhn": [
+              37.98,
+              38.04,
+              38.22,
+              38.16
+            ],
+            "mittel_m_nhn": 38.1,
+            "art": "hoechster_eckpunkt",
+            "herleitung": "höchster Geländepunkt an den Gebäudeecken (nächster DGM-Punkt je Ecke) — keine Abgrabung angenommen"
+          },
+          "traufhoehe_m_nhn": 47.22,
+          "firsthoehe_m_nhn": 47.22,
+          "dach": {
+            "form": "flach",
+            "neigung_grad": 0.0,
+            "firstrichtung": "laengs",
+            "ueberstand_m": 0.0,
+            "herkunft": "platzhalter",
+            "warum": "kein Dach angegeben — als Flachdach gerechnet",
+            "traufhoehe_m": 9.0,
+            "firsthoehe_m": 9.0,
+            "dachaufbau_m": 0.0,
+            "brutto_geneigt_m2": 224.0,
+            "brutto_projiziert_m2": 224.0,
+            "teilflaechen": 1,
+            "hinweis": "Die Solaranlagen-Verordnung NRW nennt als Bezugsflaeche die 'gesamte Dachflaeche, die ein Gebaeude ueberdeckt'. Ob damit die geneigte oder die projizierte Flaeche gemeint ist, entscheidet dieses Modul nicht.",
+            "teile": [
+              {
+                "art": "flach",
+                "azimut_grad": null,
+                "neigung_grad": 0.0,
+                "flaeche_m2": 224.0,
+                "projiziert_m2": 224.0
+              }
+            ]
+          },
+          "solarpflicht": {
+            "fall": "neubau",
+            "schwelle": 0.3,
+            "mass": "geneigte Dachflaeche — Bezugsflaeche und Modulflaeche in derselben Projektion",
+            "stichtag": "Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn",
+            "herkunft": "abgeleitet",
+            "ist_feststellung": false,
+            "reicht": true,
+            "bruttodachflaeche_m2": 271.25,
+            "nicht_nord_m2": 271.25,
+            "pflicht_modulflaeche_m2": 81.38,
+            "stufen": [
+              {
+                "ueberstand_m": 0.0,
+                "bruttodachflaeche_m2": 224.0,
+                "nicht_nord_m2": 224.0,
+                "pflicht_modulflaeche_m2": 67.2,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 224.0,
+                    "nicht_nord_m2": 224.0,
+                    "pflicht_modulflaeche_m2": 67.2,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 224.0,
+                    "nicht_nord_m2": 224.0,
+                    "pflicht_modulflaeche_m2": 67.2,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 224.0,
+                    "nicht_nord_m2": 224.0,
+                    "pflicht_modulflaeche_m2": 67.2,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.3,
+                "bruttodachflaeche_m2": 242.36,
+                "nicht_nord_m2": 242.36,
+                "pflicht_modulflaeche_m2": 72.71,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 242.36,
+                    "nicht_nord_m2": 242.36,
+                    "pflicht_modulflaeche_m2": 72.71,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 242.36,
+                    "nicht_nord_m2": 242.36,
+                    "pflicht_modulflaeche_m2": 72.71,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 242.36,
+                    "nicht_nord_m2": 242.36,
+                    "pflicht_modulflaeche_m2": 72.71,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              },
+              {
+                "ueberstand_m": 0.75,
+                "bruttodachflaeche_m2": 271.25,
+                "nicht_nord_m2": 271.25,
+                "pflicht_modulflaeche_m2": 81.38,
+                "reicht": true,
+                "je_lesart": {
+                  "eng": {
+                    "bruttodachflaeche_m2": 271.25,
+                    "nicht_nord_m2": 271.25,
+                    "pflicht_modulflaeche_m2": 81.38,
+                    "reicht": true
+                  },
+                  "peilung": {
+                    "bruttodachflaeche_m2": 271.25,
+                    "nicht_nord_m2": 271.25,
+                    "pflicht_modulflaeche_m2": 81.38,
+                    "reicht": true
+                  },
+                  "weit": {
+                    "bruttodachflaeche_m2": 271.25,
+                    "nicht_nord_m2": 271.25,
+                    "pflicht_modulflaeche_m2": 81.38,
+                    "reicht": true
+                  }
+                },
+                "lesarten_einig": true
+              }
+            ],
+            "ueberstand_herkunft": "platzhalter",
+            "spanne": {
+              "ueberstand_m": [
+                0.0,
+                0.75
+              ],
+              "pflicht_modulflaeche_m2": [
+                67.2,
+                81.38
+              ],
+              "herkunft": "platzhalter",
+              "warum": "Der Dachueberstand zaehlt nach § 2 Abs. 3 zur Bruttodachflaeche, ist in dieser Planungstiefe aber nicht bekannt. Die Spanne ist eine Annahme dieses Werkzeugs, keine Angabe des Entwurfs."
+            },
+            "vorbehalte": [
+              "Vorpruefung mit Vorbehalt, keine Feststellung.",
+              "Der Dachueberstand ist nicht gesetzt. Beurteilt wird der unguenstigste Fall der angenommenen Spanne.",
+              "Ausnahmen nach § 5 SAN-VO (technische Unmoeglichkeit, wirtschaftliche Unvertretbarkeit, Erfuellung durch Solarthermie oder Fassaden-PV, unbillige Haerte) beurteilt ein Mensch. Eine Befreiung wegen unbilliger Haerte gibt es nur auf Antrag (§ 9 SAN-VO).",
+              "Die Ausnahmen sind nicht abschliessend aufgezaehlt (§ 42a Abs. 4 BauO NRW: „insbesondere“).",
+              "Oertliche Bauvorschrift (§ 89 Abs. 1 Nr. 1 BauO NRW) und Bebauungsplan gehen vor und sind eigens zu pruefen (§ 42a Abs. 1 Satz 3 BauO NRW).",
+              "Dachaufbauten, Dachfenster und andere Dachnutzungen sind nicht beruecksichtigt; sie verkleinern die nutzbare Flaeche.",
+              "Bei Reihen- oder Doppelhaeusern bestimmt die Zahl der Gebaeude im Sinne der Verordnung die Bezugsflaeche; das Werkzeug fuehrt Baukoerper, nicht Gebaeude.",
+              "Gilt fuer Wohngebaeude bei Bauantrag nach dem 1. Januar 2025; bei Genehmigungsfreistellung nach § 63 BauO NRW zählt stattdessen der Baubeginn.",
+              "Solarthermie erfuellt die Pflicht nur, soweit sie das wirtschaftliche Flaechenpotenzial ausschoepft; Photovoltaik zaehlt auch auf anderen Aussenflaechen des Gebaeudes (§ 42a Abs. 6 BauO NRW)."
+            ]
+          },
+          "huelle": {
+            "huellflaeche_m2": 988.0,
+            "anteile_m2": {
+              "boden": 224.0,
+              "wand": 540.0,
+              "giebel": 0.0,
+              "dach": 224.0
+            },
+            "volumen_m3": 2016.0,
+            "dachvolumen_m3": 0.0,
+            "a_v_je_m": 0.4901,
+            "herkunft": "abgeleitet",
+            "ueberstand_in_huelle": false,
+            "vorbehalt": "Geometrische Huelle des Baukoerpers, nicht die waermeuebertragende Umfassungsflaeche nach GModG (bis Juli 2026 GEG): welche Bauteile dort zaehlen, haengt davon ab, was beheizt ist (Keller, Dachraum, Durchfahrten). Das ist Bauphysik und gehoert in die Fachplanung."
+          },
+          "gelaende_gefaelle": {
+            "gefaelle_m": 0.16,
+            "tiefster_m_nhn": 37.98,
+            "hoechster_m_nhn": 38.14,
+            "punkte": 9,
+            "genaehert": false,
+            "warum": "aus den DGM1-Punkten unter dem Grundriss"
+          },
+          "abstand_grenze_m": 15.75,
+          "abstandsflaeche_erforderlich_m": 3.68,
+          "abstandsflaeche_erforderlich_streng_m": 3.68,
+          "abstandsflaechen": [
+            {
+              "wand": 2,
+              "laenge_m": 16.0,
+              "tiefe_m": 3.64,
+              "h_m": 9.09,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.09,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  9.0,
+                  -2.0
+                ],
+                [
+                  9.0,
+                  14.0
+                ],
+                [
+                  12.636,
+                  14.0
+                ],
+                [
+                  12.636,
+                  -2.0
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            },
+            {
+              "wand": 3,
+              "laenge_m": 14.0,
+              "tiefe_m": 3.61,
+              "h_m": 9.03,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.03,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  9.0,
+                  14.0
+                ],
+                [
+                  -5.0,
+                  14.0
+                ],
+                [
+                  -5.0,
+                  17.612000000000002
+                ],
+                [
+                  9.0,
+                  17.612000000000002
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            },
+            {
+              "wand": 4,
+              "laenge_m": 16.0,
+              "tiefe_m": 3.66,
+              "h_m": 9.15,
+              "rolle": "flach",
+              "dachzuschlag_m": 0.0,
+              "gelaende_zuschlag_m": 0.15,
+              "grundlage": "§ 6 Abs. 4 Flachdach, kein Zuschlag BauO NRW; Gelände: mittlere Wandhöhe nach § 6 Abs. 4 Sätze 4 und 5",
+              "polygon": [
+                [
+                  -5.0,
+                  14.0
+                ],
+                [
+                  -5.0,
+                  -2.0
+                ],
+                [
+                  -8.66,
+                  -2.0
+                ],
+                [
+                  -8.66,
+                  14.0
+                ]
+              ],
+              "auf_grundstueck": true,
+              "koerper": "K2"
+            }
+          ],
+          "abstandsflaeche_nicht_gerechnet": [
+            "Dachgauben und Dachaufbauten (§ 6 Abs. 4 Satz 7 Nr. 2 Buchst. b BauO NRW): werden nicht modelliert. Ist ihre Gesamtlänge je Dachfläche größer als die halbe Wand darunter, kommt ein Drittel der Dachhöhe hinzu — auch unter 45 Grad.",
+            "Geneigtes Gelände (§ 6 Abs. 4 Sätze 4 und 5): gerechnet je Wand aus den Geländehöhen an ihren Ecken (nächster DGM-Punkt, nicht interpoliert); Abgrabungen nach Satz 6 sind nicht modelliert.",
+            "Geländeoberfläche (§ 2 Abs. 4 BauO NRW): maßgeblich ist die Fläche, die sich aus der Baugenehmigung oder den Festsetzungen des Bebauungsplans ergibt, im Übrigen die natürliche. Gerechnet wird mit dem natürlichen Gelände aus dem Geländemodell; eine festgesetzte Höhenlage, Aufschüttung oder Abgrabung ist nicht berücksichtigt, und ob die Zahl dadurch zu hoch oder zu niedrig liegt, ist offen"
+          ],
+          "raster": {
+            "geprueft": true,
+            "raster_mm": 125.0,
+            "rest_breite_mm": 0,
+            "rest_tiefe_mm": 0,
+            "rest_geschosshoehe_mm": 0
+          },
+          "ring_lokal": [
+            [
+              -5.0,
+              -2.0
+            ],
+            [
+              9.0,
+              -2.0
+            ],
+            [
+              9.0,
+              14.0
+            ],
+            [
+              -5.0,
+              14.0
+            ]
+          ],
+          "fassaden": [
+            {
+              "kante": "1-2",
+              "von": [
+                -5.0,
+                -2.0
+              ],
+              "nach": [
+                9.0,
+                -2.0
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 180.0,
+              "himmelsrichtung": "S",
+              "flaeche_bis_traufe_m2": 126.0
+            },
+            {
+              "kante": "2-3",
+              "von": [
+                9.0,
+                -2.0
+              ],
+              "nach": [
+                9.0,
+                14.0
+              ],
+              "laenge_m": 16.0,
+              "azimut_grad": 90.0,
+              "himmelsrichtung": "O",
+              "flaeche_bis_traufe_m2": 144.0
+            },
+            {
+              "kante": "3-4",
+              "von": [
+                9.0,
+                14.0
+              ],
+              "nach": [
+                -5.0,
+                14.0
+              ],
+              "laenge_m": 14.0,
+              "azimut_grad": 0.0,
+              "himmelsrichtung": "N",
+              "flaeche_bis_traufe_m2": 126.0
+            },
+            {
+              "kante": "4-1",
+              "von": [
+                -5.0,
+                14.0
+              ],
+              "nach": [
+                -5.0,
+                -2.0
+              ],
+              "laenge_m": 16.0,
+              "azimut_grad": 270.0,
+              "himmelsrichtung": "W",
+              "flaeche_bis_traufe_m2": 144.0
+            }
+          ],
+          "massketten": [
+            {
+              "kante": 0,
+              "laenge_m": 14.0
+            },
+            {
+              "kante": 1,
+              "laenge_m": 16.0
+            },
+            {
+              "kante": 2,
+              "laenge_m": 14.0
+            },
+            {
+              "kante": 3,
+              "laenge_m": 16.0
+            }
+          ],
+          "koten": [
+            {
+              "art": "oberkante",
+              "kuerzel": "OK",
+              "wert_m_nhn": 47.22
+            }
+          ]
+        }
+      ],
+      "erschliessung": [
+        {
+          "id": "kern-01",
+          "art": "kern",
+          "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+          "flaeche_m2": 20.0,
+          "koerper": "K1",
+          "geschosse": 3,
+          "geschossflaeche_m2": 60.0,
+          "ring_lokal": [
+            [
+              -14.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -6.0
+            ],
+            [
+              -10.0,
+              -1.0
+            ],
+            [
+              -14.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "id": "schacht-01",
+          "art": "schachtzone",
+          "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+          "flaeche_m2": 9.0,
+          "koerper": null,
+          "geschosse": null,
+          "geschossflaeche_m2": null,
+          "ring_lokal": [
+            [
+              14.0,
+              8.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              14.0,
+              11.0
+            ]
+          ]
+        }
+      ],
+      "kennzahlen": {
+        "grundstueck_m2": 4076.0,
+        "grundflaeche_m2": 497.0,
+        "grz": 0.122,
+        "grz_ii": 0.211,
+        "grz_ii_grenze": {
+          "wert": 0.525,
+          "vollstaendig": true,
+          "herleitung": "GRZ 0.35 zuzüglich 50 %, höchstens 0.8 (§ 19 Abs. 4 Satz 2 BauNVO); die Plan-Datei nennt 0.8 — das gilt nur, wenn der Bebauungsplan nach § 19 Abs. 4 Satz 3 abweichend festsetzt, und geht deshalb nicht in die Rechnung",
+          "angabe": 0.8,
+          "guenstiger": [
+            "§ 19 Abs. 4 Satz 2 Halbsatz 3 BauNVO: weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden.",
+            "§ 19 Abs. 4 Satz 3 BauNVO: Der Bebauungsplan kann abweichende Bestimmungen treffen.",
+            "§ 19 Abs. 4 Satz 4 BauNVO: Im Einzelfall kann von der Grenze abgesehen werden, bei geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder wenn die Einhaltung die zweckentsprechende Grundstücksnutzung wesentlich erschwert.",
+            "§ 19 Abs. 5 BauNVO: In Gewerbe-, Industrie- und sonstigen Sondergebieten dürfen Anlagen für Solar- und Windenergie die zulässige Grundfläche überschreiten."
+          ]
+        },
+        "bestand": {
+          "umgang": null,
+          "gewaehlt": false,
+          "lesart": "unbekannt",
+          "bebaut": null,
+          "warum": "das Kontextmodell fuehrt keinen Bestand (aelteres Format oder synthetisches Modell)",
+          "abbruch": false
+        },
+        "anrechenbare_flaechen_m2": 365.0,
+        "geschossflaeche_m2": 1491.0,
+        "gfz": 0.366,
+        "bgf_m2": 1491.0,
+        "brutto_rauminhalt_m3": 5040.0,
+        "hoehe_max_m": 9.0,
+        "firsthoehe_max_m": 9.0,
+        "gelaende_gefaelle_max_m": 0.16,
+        "huellflaeche_m2": 2344.0,
+        "umbautes_volumen_m3": 5040.0,
+        "a_v_je_m": 0.4651,
+        "dachflaeche_brutto_geneigt_m2": 560.0,
+        "dachflaeche_brutto_projiziert_m2": 560.0,
+        "gebaeudehoehe_max_m": 8.82,
+        "kontext_hoehe_median_m": 12.1,
+        "kontext_hoehe_max_m": 17.9,
+        "hoehe_zu_kontext": 0.74,
+        "hoehe_okff_m": 6.14,
+        "gebaeudeklasse": "GK3",
+        "gebaeudeklasse_herkunft": "abgeleitet — OKFF höchstes Geschoss 6.14 m über Gelände, § 2 Abs. 3 BauO NRW",
+        "gebaeudeklasse_besser_moeglich": "GK1 (freistehend) oder GK2, wenn höchstens zwei Nutzungseinheiten mit zusammen nicht mehr als 400 m²",
+        "gebaeudeklasse_vorbehalt": "Erdgeschossfußboden auf dem höchsten Geländepunkt an den Ecken angenommen, gemessen über dem Mittel des natürlichen Geländes; setzt der Entwurf das Erdgeschoss höher (Sockel), liegt der Wert zu niedrig, und eine festgesetzte Geländeoberfläche (§ 2 Abs. 4 BauO NRW) ist nicht berücksichtigt; Zahl der Nutzungseinheiten nicht bekannt",
+        "erschliessungsflaeche_m2": 29.0,
+        "erschliessung_geschossflaeche_m2": 60.0,
+        "erschliessung_anteil_gf": 0.04,
+        "flaechenmethode": "vereinigt (Streifenintegration, 5 cm)"
+      },
+      "befunde": [
+        {
+          "art": "gelb",
+          "koerper": "K1, K2",
+          "regel": "Geometrie",
+          "text": "Baukörper überlappen — Grundfläche vereinigt gerechnet, nicht summiert"
+        },
+        {
+          "art": "gelb",
+          "koerper": "K1/K2",
+          "regel": "Abstandsfläche",
+          "text": "Abstandsflächen überdecken sich an einer einspringenden Ecke (Wand 3 und 4) — im Einzelfall gegen § 6 Abs. 3 BauO NRW zu prüfen"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Bestand",
+          "text": "Ob auf dem Grundstück schon etwas steht, ist unbekannt — GRZ und GFZ sind ohne Bestand gerechnet und insoweit zu günstig"
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "BauNVO-Fassung",
+          "text": "BauNVO-Fassung nicht bestimmt: das Datum der öffentlichen Auslegung fehlt (quelle.ausgelegt_am; §§ 25 bis 25g BauNVO). Gerechnet ist nach der geltenden Fassung — bei einem älteren Plan unter Vorbehalt"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K1",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 101 bis 119 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": "K2",
+          "regel": "Solarpflicht",
+          "text": "rechnerisch erfüllbar — Pflichtbelegung 67 bis 81 m² je nach Dachüberstand (0 bis 0,75 m angenommen, nicht gesetzt); beurteilt wurde das obere Ende"
+        },
+        {
+          "art": "hinweis",
+          "koerper": null,
+          "regel": "Solarpflicht",
+          "text": "Solarpflicht: Festlegungen durch örtliche Bauvorschrift oder Bebauungsplan gehen vor (§ 42a Abs. 1 Satz 3 BauO NRW) und können mehr verlangen — sie sind nicht geprüft",
+          "immer": true
+        },
+        {
+          "art": "gelb",
+          "koerper": null,
+          "regel": "Erschließung",
+          "text": "schacht-01 (schachtzone) liegt nicht vollständig in einem Baukörper — Fläche nicht zugeordnet"
+        }
+      ],
+      "ampel": "gelb"
+    }
+  ],
+  "erzeugt_mit": {
+    "site-context": {
+      "commit": "c3775e6",
+      "zeit": "2026-12-12T09:36:00Z",
+      "sauber": true
+    },
+    "stack-suite": {
+      "commit": "87c10ca",
+      "zeit": "2026-12-13T16:21:00Z",
+      "sauber": false
+    }
+  }
+}

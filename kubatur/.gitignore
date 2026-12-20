@@ -1,0 +1,30 @@
+# Fremdbibliothek, nicht mitversioniert — siehe vendor/HOLEN.md
+# (auch die Arbeitskopie, die oberflaeche.py neben die Seite legt)
+deck.gl.min.js
+# K2 bleibt aus dem oeffentlichen Repo (DR-0012)
+*.k2.json
+__pycache__/
+# Arbeitskopie mit eingebetteter Bibliothek (1,7 MB) — bei Bedarf neu erzeugen
+beispiel/kubatur-lokal.html
+
+# Rohdaten der Geobasis gehoeren nicht ins Repo: sie sind jederzeit identisch
+# neu ladbar, und ihre Herkunft steckt in quellen.json (URL, Stand, SHA-256).
+# Was dagegen ein Zeitpunktabzug ist (WFS-Ergebnis, kontext.json), wird
+# versioniert — aber im privaten projects-Repo, nicht hier.
+*.gml
+*.tif
+*.xyz
+# Erzeugte Ansicht mit eingebetteter Bibliothek — in Sekunden neu erzeugt
+projekt*/kubatur.html
+# Streuausgaben aus dem Arbeitsverzeichnis
+/kennzahlen.json
+/kubatur.json
+/quellen.json
+# Reale Projektdaten liegen im privaten projects-Repo (DR-0004 4.2), nicht hier
+projekt*/
+# Erzeugte Auskunft und Zwischenstaende — in Sekunden neu erzeugt; die Eingaben
+# daneben (kontext.json, planungsrecht.yaml, kalkulation.yaml) sind die Quelle.
+beispiel/machbarkeit.html
+beispiel/machbarkeit.json
+beispiel/residualwert.json
+beispiel/kennzahlen.json

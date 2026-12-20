@@ -1,0 +1,55 @@
+# ERFUNDEN — Kennwerte des Demo-Datensatzes #134, erzeugt aus
+# beispiel/kalkulation.yaml; jede Herkunft platzhalter (DR-0027 9.2).
+format: firn-kalkulation
+version: "0.1"
+# BEISPIELDATEN. Frei erfundene Zahlen, plausibel gereiht, nirgends belegt —
+# derselbe Status wie bplan-4711-beispiel.txt. Sie stehen hier, damit der
+# Rechenweg ohne K2-Daten prüfbar ist, und aus keinem anderen Grund.
+# Jeder Wert trägt deshalb herkunft: platzhalter, und das Ergebnis erbt sie.
+# Eine echte Kalkulation heißt kalkulation.k2.json und liegt nicht im Repo.
+datenklasse: K1
+waehrung: EUR
+stand: "2026-09-12"
+verwertung: verkauf
+wagnis_gewinn_bezug: kosten
+
+erloes:
+  wohnflaeche_je_bgf:
+    wert: 0.78
+    herkunft: platzhalter
+    quelle: "Beispielwert — im Ernstfall aus dem Grundriss, nicht aus der Faustformel"
+  verkaufspreis_eur_je_m2_wfl:
+    wert: 5600
+    herkunft: platzhalter
+    quelle: "Beispielwert — im Ernstfall Gutachterausschuss/Kaufpreissammlung"
+  vertriebskosten_anteil:
+    wert: 0.04
+    herkunft: platzhalter
+
+einheitspreise:
+  sembla-hohlblockstein-i2-125:
+    material_eur_je_stueck: { wert: 3.40, herkunft: platzhalter, quelle: "Beispielwert" }
+    lohn_eur_je_stueck:     { wert: 2.10, herkunft: platzhalter, quelle: "Beispielwert" }
+
+kennwerte_je_gewerk:
+  gruendung:     { wert: 190, herkunft: platzhalter, quelle: "Beispielwert" }
+  tragwerk:      { wert: 520, herkunft: platzhalter, quelle: "Beispielwert" }
+  fassade:       { wert: 310, herkunft: platzhalter, quelle: "Beispielwert" }
+  dach:          { wert: 130, herkunft: platzhalter, quelle: "Beispielwert" }
+  innenausbau:   { wert: 480, herkunft: platzhalter, quelle: "Beispielwert" }
+  tga:           { wert: 460, herkunft: platzhalter, quelle: "Beispielwert" }
+  aussenanlagen: { wert: 70,  herkunft: platzhalter, quelle: "Beispielwert" }
+
+weitere_kosten:
+  kg100_200_eur_je_m2_grundstueck: { wert: 45,   herkunft: platzhalter }
+  kg500_anteil_kg300_400:          { wert: 0.05, herkunft: platzhalter }
+  kg600_eur:                       { wert: 0,    herkunft: platzhalter, quelle: "Beispielsetzung — keine Ausstattung angesetzt" }
+  baunebenkosten_anteil:           { wert: 0.18, herkunft: platzhalter }
+  finanzierung_anteil:             { wert: 0.05, herkunft: platzhalter }
+  wagnis_gewinn_anteil:            { wert: 0.15, herkunft: platzhalter }
+
+erwerbsnebenkosten:
+  grunderwerbsteuer:   { wert: 0.065, herkunft: platzhalter,
+                         quelle: "GrEStG i. V. m. Landesrecht NRW, 6,5 %" }
+  notar_und_grundbuch: { wert: 0.02,  herkunft: platzhalter }
+  makler:              { wert: 0.0,   herkunft: platzhalter, quelle: "Beispielsetzung — kein Makler angesetzt" }

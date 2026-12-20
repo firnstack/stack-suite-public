@@ -1,0 +1,87 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::25832"
+  }
+ },
+ "datenklasse": "K1",
+ "hinweis": "ERFUNDEN. Synthetisches Beispielgrundstueck, passend zu beispiel/kontext.json — damit die ganze Kette ohne Netz und ohne Projektdaten pruefbar ist.",
+ "adresse": {
+  "eingabe": "Beispielweg 1, Musterstadt",
+  "amtlich": "Beispielweg 1, Musterstadt (Beispiel)",
+  "strasse": "Beispielweg",
+  "hausnummer": "1",
+  "zusatz": null,
+  "gemeinde": "Musterstadt",
+  "gemeindeschluessel": "00000000",
+  "punkt_utm32": [
+   435000.0,
+   5704300.0
+  ],
+  "qualitaet": "A",
+  "herkunft": "platzhalter",
+  "vorbehalt": "Beispieldaten, keine amtliche Auskunft.",
+  "quelle": {
+   "art": "beispiel",
+   "datei": "keine",
+   "dienst": null,
+   "stand_der_daten": "2026-09-07"
+  }
+ },
+ "flurstueck": {
+  "kennung": "beispiel-flurstueck",
+  "gemarkung": "Musterstadt",
+  "gemarkungsschluessel": "000000",
+  "flur": "001",
+  "flaeche_amtlich_m2": 4076.0,
+  "lagebezeichnung": "Beispielweg 1",
+  "tatsaechliche_nutzung": "Wohnbauflaeche",
+  "objektkennung": "BEISPIEL",
+  "stand": "2026-09-07"
+ },
+ "flurstueck_herkunft": {
+  "flaeche_amtlich_m2": "platzhalter",
+  "vorbehalt": "Beispieldaten."
+ },
+ "flurstueck_quelle": {
+  "art": "beispiel",
+  "dienst": "keiner"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "flurstueckskennzeichen": "beispiel-flurstueck"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       434966.0,
+       5704274.0
+      ],
+      [
+       435036.0,
+       5704270.0
+      ],
+      [
+       435040.0,
+       5704328.0
+      ],
+      [
+       434970.0,
+       5704332.0
+      ],
+      [
+       434966.0,
+       5704274.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

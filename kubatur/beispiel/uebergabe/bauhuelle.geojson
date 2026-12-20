@@ -1,0 +1,52 @@
+{
+ "type": "FeatureCollection",
+ "name": "bauhuelle",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::25832"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "K1",
+    "geschosse": 3,
+    "geschosshoehe_m": 3.0,
+    "hoehe_m": 9.0,
+    "gebaeudehoehe_ueber_bezug_m": 8.8,
+    "grundflaeche_m2": 959.9,
+    "gelaende_m_nhn": 38.2,
+    "herkunft": "Kubatur-Studie, nicht freigegeben"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       434980.25,
+       5704287.85
+      ],
+      [
+       435019.75,
+       5704287.85
+      ],
+      [
+       435019.75,
+       5704312.15
+      ],
+      [
+       434980.25,
+       5704312.15
+      ],
+      [
+       434980.25,
+       5704287.85
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

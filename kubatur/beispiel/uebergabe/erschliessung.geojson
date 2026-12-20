@@ -1,0 +1,84 @@
+{
+ "type": "FeatureCollection",
+ "name": "erschliessung",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::25832"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kern-01",
+    "art": "kern",
+    "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+    "flaeche_m2": 20.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       434986.0,
+       5704294.0
+      ],
+      [
+       434990.0,
+       5704294.0
+      ],
+      [
+       434990.0,
+       5704299.0
+      ],
+      [
+       434986.0,
+       5704299.0
+      ],
+      [
+       434986.0,
+       5704294.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "schacht-01",
+    "art": "schachtzone",
+    "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+    "flaeche_m2": 9.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       435014.0,
+       5704308.0
+      ],
+      [
+       435017.0,
+       5704308.0
+      ],
+      [
+       435017.0,
+       5704311.0
+      ],
+      [
+       435014.0,
+       5704311.0
+      ],
+      [
+       435014.0,
+       5704308.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "format": "firn-kubatur-erschliessung",
+  "version": "0.1",
+  "hinweis": "Gesetzt, nicht hergeleitet (DR-0015 15.2). Lokale Koordinaten in Meter, gleiche Konvention wie kontext.json. Alternativ GeoJSON in EPSG:25832.",
+  "elemente": [
+    {
+      "id": "kern-01",
+      "art": "kern",
+      "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+      "ring_lokal": [[-14.0, -6.0], [-10.0, -6.0], [-10.0, -1.0], [-14.0, -1.0]]
+    },
+    {
+      "id": "schacht-01",
+      "art": "schachtzone",
+      "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+      "ring_lokal": [[14.0, 8.0], [17.0, 8.0], [17.0, 11.0], [14.0, 11.0]]
+    }
+  ]
+}

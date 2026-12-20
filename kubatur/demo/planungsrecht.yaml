@@ -1,0 +1,33 @@
+# ERFUNDEN — Demo-Datensatz #134. Bebauungsplan, Gemeinde und Daten gibt es
+# nicht. Gegen diesen Plan wird die Variante "Ersatzneubau" absichtlich rot.
+format: firn-planungsrecht
+version: '0.1'
+rechtsfall: '30'
+quelle:
+  dokument: Bebauungsplan Nr. 0815 „Am Musterweg“, Beispielstadt (erfunden)
+  stand: '2016-06-01'
+  ausgelegt_am: '2015-11-02'
+  fundstelle: erfunden — Demo-Datensatz, kein Plan
+art_der_nutzung: WA
+bauweise: offen
+mass:
+  grz_max: 0.4
+  grz_ii_max: 0.6
+  gfz_max: 1.0
+  vollgeschosse_max: 3
+hoehe:
+  bezugspunkt_m_nhn: 116.3
+  bezugspunkt_beschreibung: OK Gehweg Musterweg, Mitte Grundstücksgrenze (erfunden)
+  gh_max_m: 12.0
+  th_max_m: null
+  fh_max_m: null
+abstandsflaechen:
+  faktor: 0.4
+  mindestmass_m: 3.0
+  grundlage: BauO NRW § 6
+baufenster: null
+anrechenbare_flaechen_m2:
+  stellplaetze_und_zufahrten: 90
+  nebenanlagen: 20
+  tiefgarage_ausserhalb: 0
+geschosshoehe_m: 3.0

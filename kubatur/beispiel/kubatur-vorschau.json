@@ -1,0 +1,387 @@
+{
+ "format": "firn-kubatur-studie",
+ "version": "0.1",
+ "datenklasse": "K1",
+ "erzeugt_am": "2026-09-07",
+ "erzeugt_von": "kubatur.html (Vorschau)",
+ "kontext": {
+  "datei": "kontext.json",
+  "sha256": "8b394ab44fe9383d6fea3720017ac0af76933978e8771e3e733b3c6e3ecf20b7"
+ },
+ "recht": {
+  "datei": "beispiel/planungsrecht.yaml",
+  "sha256": "51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916"
+ },
+ "regeln": {
+  "format": "firn-planungsrecht-aufgeloest",
+  "rechtsfall": "§ 30",
+  "quelle": {
+   "datei": "planungsrecht.yaml",
+   "sha256": "51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916",
+   "dokument": "Bebauungsplan Nr. 4711 (Beispiel)",
+   "stand": "2019-05-14",
+   "fundstelle": "Beispieldaten"
+  },
+  "art_der_nutzung": "WA",
+  "bauweise": "offen",
+  "grz_max": 0.35,
+  "grz_ii_max": 0.8,
+  "gfz_max": 0.9,
+  "vollgeschosse_max": 3,
+  "gh_max_m": 11.5,
+  "th_max_m": null,
+  "fh_max_m": null,
+  "abstandsflaeche_faktor": 0.4,
+  "abstandsflaeche_min_m": 3,
+  "abstandsflaeche_grundlage": "BauO NRW 2018 § 6",
+  "geschosshoehe_m": 3,
+  "bgf_je_geschossflaeche": 1,
+  "umgebung": null,
+  "herkunft": {
+   "grz_max": "festgesetzt",
+   "grz_ii_max": "festgesetzt",
+   "gfz_max": "festgesetzt",
+   "vollgeschosse_max": "festgesetzt",
+   "gh_max_m": "festgesetzt",
+   "abstandsflaeche_faktor": "festgesetzt",
+   "abstandsflaeche_min_m": "festgesetzt",
+   "geschosshoehe_m": "festgesetzt",
+   "bgf_je_geschossflaeche": "aus der Studie übernommen",
+   "bezugspunkt_m_nhn": "festgesetzt"
+  },
+  "bezugspunkt_m_nhn": 38.4,
+  "bezugspunkt_beschreibung": "OK Gehweg Mitte Zufahrt (Beispiel)",
+  "baufenster_lokal": [
+   [
+    -27.34,
+    -21.14
+   ],
+   [
+    30.06,
+    -24.42
+   ],
+   [
+    33.34,
+    23.14
+   ],
+   [
+    -24.06,
+    26.42
+   ]
+  ],
+  "baufenster_flaeche_m2": 2740.7,
+  "baufenster_wgs84": [
+   [
+    8.0634579,
+    51.4859174
+   ],
+   [
+    8.0642851,
+    51.4858945
+   ],
+   [
+    8.0643235,
+    51.4863225
+   ],
+   [
+    8.0634964,
+    51.4863454
+   ]
+  ],
+  "baufenster_quelle": {
+   "datei": "baufenster.geojson",
+   "sha256": "dd6fecee5c584330ae592f0a36ee8712b53dd1c0e23097323fac540cb754e2c7"
+  },
+  "anrechenbare_flaechen_m2": {
+   "stellplaetze_und_zufahrten": 320,
+   "nebenanlagen": 45,
+   "tiefgarage_ausserhalb": 0
+  },
+  "anrechenbar_summe_m2": 365
+ },
+ "systemraster_mm": 125,
+ "erschliessung": [
+  {
+   "id": "kern-01",
+   "art": "kern",
+   "begruendung": "Treppenhaus mit Aufzug, notwendige Treppe nach § 35 BauO NRW",
+   "ring_lokal": [
+    [
+     -14,
+     -6
+    ],
+    [
+     -10,
+     -6
+    ],
+    [
+     -10,
+     -1
+    ],
+    [
+     -14,
+     -1
+    ]
+   ],
+   "flaeche_m2": 20
+  },
+  {
+   "id": "schacht-01",
+   "art": "schachtzone",
+   "begruendung": "Steigschaechte Sanitaer und Lueftung, uebereinander in allen Geschossen",
+   "ring_lokal": [
+    [
+     14,
+     8
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     14,
+     11
+    ]
+   ],
+   "flaeche_m2": 9
+  }
+ ],
+ "varianten": [
+  {
+   "name": "A",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      0,
+      0
+     ],
+     "breite": 39.5,
+     "tiefe": 24.3,
+     "drehung_grad": 0,
+     "geschosse": 3,
+     "geschosshoehe_m": 3
+    }
+   ],
+   "kennzahlen_vorschau": {
+    "grundstueck_m2": 4076,
+    "grundflaeche_m2": 959.9,
+    "grz": 0.235,
+    "grz_ii": 0.325,
+    "bestand": {
+     "umgang": null,
+     "gewaehlt": false,
+     "lesart": "unbekannt",
+     "bebaut": null,
+     "abbruch": false
+    },
+    "anrechenbare_flaechen_m2": 365,
+    "geschossflaeche_m2": 2879.6,
+    "gfz": 0.706,
+    "bgf_m2": 2879.6,
+    "brutto_rauminhalt_m3": 8638.7,
+    "hoehe_max_m": 9,
+    "firsthoehe_max_m": 9,
+    "huellflaeche_m2": 3068.1,
+    "umbautes_volumen_m3": 8638.7,
+    "a_v_je_m": 0.3552,
+    "dachflaeche_brutto_geneigt_m2": 959.9,
+    "dachflaeche_brutto_projiziert_m2": 959.9,
+    "gebaeudehoehe_max_m": 8.8,
+    "kontext_hoehe_median_m": 12.1,
+    "kontext_hoehe_max_m": 17.9,
+    "hoehe_zu_kontext": 0.74,
+    "hoehe_okff_m": 6.2,
+    "gebaeudeklasse": "GK3",
+    "erschliessungsflaeche_m2": 29,
+    "erschliessung_geschossflaeche_m2": 87,
+    "erschliessung_anteil_gf": 0.03,
+    "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+   }
+  },
+  {
+   "name": "B",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      -12,
+      -4
+     ],
+     "breite": 22,
+     "tiefe": 16,
+     "drehung_grad": 6,
+     "geschosse": 4,
+     "geschosshoehe_m": 3
+    },
+    {
+     "id": "K2",
+     "mitte": [
+      16,
+      10
+     ],
+     "breite": 18,
+     "tiefe": 14,
+     "drehung_grad": 6,
+     "geschosse": 3,
+     "geschosshoehe_m": 3
+    }
+   ],
+   "kennzahlen_vorschau": {
+    "grundstueck_m2": 4076,
+    "grundflaeche_m2": 604,
+    "grz": 0.148,
+    "grz_ii": 0.238,
+    "bestand": {
+     "umgang": null,
+     "gewaehlt": false,
+     "lesart": "unbekannt",
+     "bebaut": null,
+     "abbruch": false
+    },
+    "anrechenbare_flaechen_m2": 365,
+    "geschossflaeche_m2": 2164,
+    "gfz": 0.531,
+    "bgf_m2": 2164,
+    "brutto_rauminhalt_m3": 6492,
+    "hoehe_max_m": 12,
+    "firsthoehe_max_m": 12,
+    "huellflaeche_m2": 2696,
+    "umbautes_volumen_m3": 6492,
+    "a_v_je_m": 0.4153,
+    "dachflaeche_brutto_geneigt_m2": 604,
+    "dachflaeche_brutto_projiziert_m2": 604,
+    "gebaeudehoehe_max_m": 11.66,
+    "kontext_hoehe_median_m": 12.1,
+    "kontext_hoehe_max_m": 17.9,
+    "hoehe_zu_kontext": 0.99,
+    "hoehe_okff_m": 9.15,
+    "gebaeudeklasse": "GK5",
+    "erschliessungsflaeche_m2": 29,
+    "erschliessung_geschossflaeche_m2": 107,
+    "erschliessung_anteil_gf": 0.049,
+    "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+   }
+  },
+  {
+   "name": "C",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      0,
+      0
+     ],
+     "breite": 52,
+     "tiefe": 34,
+     "drehung_grad": 0,
+     "geschosse": 6,
+     "geschosshoehe_m": 3.2
+    }
+   ],
+   "kennzahlen_vorschau": {
+    "grundstueck_m2": 4076,
+    "grundflaeche_m2": 1768,
+    "grz": 0.434,
+    "grz_ii": 0.523,
+    "bestand": {
+     "umgang": null,
+     "gewaehlt": false,
+     "lesart": "unbekannt",
+     "bebaut": null,
+     "abbruch": false
+    },
+    "anrechenbare_flaechen_m2": 365,
+    "geschossflaeche_m2": 10608,
+    "gfz": 2.603,
+    "bgf_m2": 10608,
+    "brutto_rauminhalt_m3": 33945.6,
+    "hoehe_max_m": 19.2,
+    "firsthoehe_max_m": 19.2,
+    "huellflaeche_m2": 6838.4,
+    "umbautes_volumen_m3": 33945.6,
+    "a_v_je_m": 0.2015,
+    "dachflaeche_brutto_geneigt_m2": 1768,
+    "dachflaeche_brutto_projiziert_m2": 1768,
+    "gebaeudehoehe_max_m": 19.08,
+    "kontext_hoehe_median_m": 12.1,
+    "kontext_hoehe_max_m": 17.9,
+    "hoehe_zu_kontext": 1.59,
+    "hoehe_okff_m": 16.28,
+    "gebaeudeklasse": "GK5",
+    "erschliessungsflaeche_m2": 29,
+    "erschliessung_geschossflaeche_m2": 174,
+    "erschliessung_anteil_gf": 0.016,
+    "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+   }
+  },
+  {
+   "name": "D",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      -8,
+      -2
+     ],
+     "breite": 24,
+     "tiefe": 14,
+     "drehung_grad": 0,
+     "geschosse": 3,
+     "geschosshoehe_m": 3
+    },
+    {
+     "id": "K2",
+     "mitte": [
+      2,
+      6
+     ],
+     "breite": 14,
+     "tiefe": 16,
+     "drehung_grad": 0,
+     "geschosse": 3,
+     "geschosshoehe_m": 3
+    }
+   ],
+   "kennzahlen_vorschau": {
+    "grundstueck_m2": 4076,
+    "grundflaeche_m2": 497,
+    "grz": 0.122,
+    "grz_ii": 0.211,
+    "bestand": {
+     "umgang": null,
+     "gewaehlt": false,
+     "lesart": "unbekannt",
+     "bebaut": null,
+     "abbruch": false
+    },
+    "anrechenbare_flaechen_m2": 365,
+    "geschossflaeche_m2": 1491,
+    "gfz": 0.366,
+    "bgf_m2": 1491,
+    "brutto_rauminhalt_m3": 5040,
+    "hoehe_max_m": 9,
+    "firsthoehe_max_m": 9,
+    "huellflaeche_m2": 2344,
+    "umbautes_volumen_m3": 5040,
+    "a_v_je_m": 0.4651,
+    "dachflaeche_brutto_geneigt_m2": 560,
+    "dachflaeche_brutto_projiziert_m2": 560,
+    "gebaeudehoehe_max_m": 8.82,
+    "kontext_hoehe_median_m": 12.1,
+    "kontext_hoehe_max_m": 17.9,
+    "hoehe_zu_kontext": 0.74,
+    "hoehe_okff_m": 6.14,
+    "gebaeudeklasse": "GK3",
+    "erschliessungsflaeche_m2": 29,
+    "erschliessung_geschossflaeche_m2": 60,
+    "erschliessung_anteil_gf": 0.04,
+    "flaechenmethode": "vereinigt (Streifenintegration, 5 cm)"
+   }
+  }
+ ]
+}

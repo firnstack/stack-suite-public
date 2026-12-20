@@ -1,0 +1,206 @@
+{
+ "format": "firn-kubatur-studie",
+ "version": "0.1",
+ "datenklasse": "K1",
+ "erzeugt_am": "2026-09-12",
+ "erzeugt_von": "kubatur.html (Vorschau) — verbindlich ist kennzahlen.py",
+ "kontext": {
+  "datei": "kontext.json",
+  "sha256": "8b394ab44fe9383d6fea3720017ac0af76933978e8771e3e733b3c6e3ecf20b7"
+ },
+ "recht": {
+  "datei": "/tmp/bsp2/planungsrecht.yaml",
+  "sha256": "51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916"
+ },
+ "regeln": {
+  "format": "firn-planungsrecht-aufgeloest",
+  "rechtsfall": "§ 30",
+  "quelle": {
+   "datei": "planungsrecht.yaml",
+   "sha256": "51c98240d265e48cebf16007193dc2a4316eef3b2ab84fe45471e857f28fc916",
+   "dokument": "Bebauungsplan Nr. 4711 (Beispiel)",
+   "stand": "2019-05-14",
+   "fundstelle": "Beispieldaten"
+  },
+  "art_der_nutzung": "WA",
+  "bauweise": "offen",
+  "grz_max": 0.35,
+  "grz_ii_max": 0.8,
+  "gfz_max": 0.9,
+  "vollgeschosse_max": 3,
+  "gh_max_m": 11.5,
+  "th_max_m": null,
+  "fh_max_m": null,
+  "abstandsflaeche_faktor": 0.4,
+  "abstandsflaeche_min_m": 3,
+  "abstandsflaeche_grundlage": "BauO NRW 2018 § 6",
+  "geschosshoehe_m": 3,
+  "bgf_je_geschossflaeche": 1,
+  "umgebung": null,
+  "herkunft": {
+   "grz_max": "festgesetzt",
+   "grz_ii_max": "festgesetzt",
+   "gfz_max": "festgesetzt",
+   "vollgeschosse_max": "festgesetzt",
+   "gh_max_m": "festgesetzt",
+   "abstandsflaeche_faktor": "festgesetzt",
+   "abstandsflaeche_min_m": "festgesetzt",
+   "geschosshoehe_m": "festgesetzt",
+   "bgf_je_geschossflaeche": "Platzhalter — noch nicht belegt",
+   "bezugspunkt_m_nhn": "festgesetzt"
+  },
+  "bezugspunkt_m_nhn": 38.4,
+  "bezugspunkt_beschreibung": "OK Gehweg Mitte Zufahrt (Beispiel)",
+  "baufenster_lokal": [
+   [
+    -27.34,
+    -21.14
+   ],
+   [
+    30.06,
+    -24.42
+   ],
+   [
+    33.34,
+    23.14
+   ],
+   [
+    -24.06,
+    26.42
+   ]
+  ],
+  "baufenster_flaeche_m2": 2740.7,
+  "baufenster_wgs84": [
+   [
+    8.0634579,
+    51.4859174
+   ],
+   [
+    8.0642851,
+    51.4858945
+   ],
+   [
+    8.0643235,
+    51.4863225
+   ],
+   [
+    8.0634964,
+    51.4863454
+   ]
+  ],
+  "baufenster_quelle": {
+   "datei": "baufenster.geojson",
+   "sha256": "dd6fecee5c584330ae592f0a36ee8712b53dd1c0e23097323fac540cb754e2c7"
+  },
+  "anrechenbare_flaechen_m2": {
+   "stellplaetze_und_zufahrten": 320,
+   "nebenanlagen": 45,
+   "tiefgarage_ausserhalb": 0
+  },
+  "anrechenbar_summe_m2": 365
+ },
+ "systemraster_mm": 125,
+ "erschliessung": [],
+ "varianten": [
+  {
+   "name": "A",
+   "baukoerper": [
+    {
+     "id": "K1",
+     "mitte": [
+      3,
+      1
+     ],
+     "breite": 41.7,
+     "tiefe": 34.21,
+     "drehung_grad": 0,
+     "geschosse": 3,
+     "geschosshoehe_m": 3
+    }
+   ],
+   "kennzahlen_vorschau": {
+    "grundstueck_m2": 4076,
+    "grundflaeche_m2": 1426.6,
+    "grz": 0.35,
+    "grz_ii": 0.44,
+    "anrechenbare_flaechen_m2": 365,
+    "geschossflaeche_m2": 4279.7,
+    "gfz": 1.05,
+    "bgf_m2": 4279.7,
+    "brutto_rauminhalt_m3": 12839,
+    "hoehe_max_m": 9,
+    "gebaeudehoehe_max_m": 8.62,
+    "kontext_hoehe_median_m": 12.1,
+    "kontext_hoehe_max_m": 17.9,
+    "hoehe_zu_kontext": 0.74,
+    "hoehe_okff_m": 6,
+    "gebaeudeklasse": "GK3",
+    "erschliessungsflaeche_m2": 0,
+    "erschliessung_geschossflaeche_m2": 0,
+    "erschliessung_anteil_gf": 0,
+    "flaechenmethode": "Einzelflächen (keine Überschneidung)"
+   },
+   "wirtschaft_vorschau": {
+    "erloes_wohnflaeche_m2": 3338.17,
+    "erloes_brutto_eur": 18693729.6,
+    "erloes_netto_eur": 17945980.42,
+    "vertrieb_eur": 747749.18,
+    "kosten_kg300_400": 9244152,
+    "kosten_kg700": 1780160.33,
+    "kosten_summe_ohne_gewinn": 13001186.11,
+    "wagnis_und_gewinn": 1950177.92,
+    "residuum_eur": 3742365.58,
+    "grundstueck_max_eur": 3449184.86,
+    "grundstueck_max_eur_je_m2": 846.22,
+    "je_gewerk": [
+     {
+      "gewerk": "gruendung",
+      "eur_je_m2": 190,
+      "betrag_eur": 813143,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "tragwerk",
+      "eur_je_m2": 520,
+      "betrag_eur": 2225444,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "fassade",
+      "eur_je_m2": 310,
+      "betrag_eur": 1326707,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "dach",
+      "eur_je_m2": 130,
+      "betrag_eur": 556361,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "innenausbau",
+      "eur_je_m2": 480,
+      "betrag_eur": 2054256,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "tga",
+      "eur_je_m2": 460,
+      "betrag_eur": 1968662,
+      "herkunft": "platzhalter"
+     },
+     {
+      "gewerk": "aussenanlagen",
+      "eur_je_m2": 70,
+      "betrag_eur": 299579,
+      "herkunft": "platzhalter"
+     }
+    ],
+    "erwerbsnebenkosten_satz": 0.09,
+    "herkunft": "platzhalter",
+    "grundstueck_zum_brw_eur": 2119520,
+    "spielraum_eur": 1329664.86
+   }
+  }
+ ]
+}

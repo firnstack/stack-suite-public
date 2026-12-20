@@ -1,0 +1,43 @@
+# Planungsrechtlicher Rahmen — § 34 (unbeplanter Innenbereich)
+# Maszstab ist die naehere Umgebung. Die Kennwerte rechnet recht.py aus dem
+# Kontextmodell; hier stehen nur Radius und das, was du selbst weiszt.
+format: firn-planungsrecht
+version: "0.1"
+rechtsfall: "34"
+
+quelle:
+  dokument: "keine Satzung — § 34 BauGB"
+  stand: "JJJJ-MM-TT"
+  fundstelle: "Auskunft Bauamt / eigene Erhebung"
+
+art_der_nutzung: "faktisch — aus der Umgebung zu bestimmen"
+umgebung:
+  radius_m: 120              # was als 'naehere Umgebung' herangezogen wird
+  begruendung: "Blockrand beidseits der Strasse, siehe Lageplan"
+
+mass:                        # null = aus der Umgebung ableiten
+  grz_max: null
+  grz_ii_max: 0.8
+  gfz_max: null
+  vollgeschosse_max: null
+
+hoehe:
+  bezugspunkt_m_nhn: null
+  bezugspunkt_beschreibung: "OK Gelaende Grundstuecksmitte (mangels Festsetzung)"
+  gh_max_m: null             # null = hoechstes Gebaeude der naeheren Umgebung
+  th_max_m: null
+  fh_max_m: null
+
+abstandsflaechen:
+  faktor: 0.4
+  mindestmass_m: 3.0
+  grundlage: "BauO NRW 2018 § 6"
+
+baufenster: null             # faktische Bauflucht — v0 nicht automatisch ermittelt
+
+anrechenbare_flaechen_m2:
+  stellplaetze_und_zufahrten: 0
+  nebenanlagen: 0
+  tiefgarage_ausserhalb: 0
+
+geschosshoehe_m: 3.0
